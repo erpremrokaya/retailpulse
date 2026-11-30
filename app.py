@@ -249,7 +249,8 @@ def toggle(n):
     return paused, "Resume live" if paused else "Pause live", "live off" if paused else "live on"
 
 
-if __name__ == "__main__":
+def start_background_jobs():
+    """Start the demo simulator and/or live Square sync. Runs under `python app.py` and under gunicorn."""
     if os.environ.get("RETAILPULSE_SIMULATE", "1" if DEMO else "0") == "1":
         start_background()
     if os.environ.get("RETAILPULSE_SQUARE_SYNC") == "1":  # keep pulling new Square orders while the app runs
@@ -266,4 +267,9 @@ if __name__ == "__main__":
                     print("Square sync error:", exc)
                 time.sleep(60)
         threading.Thread(target=_loop, daemon=True).start()
-    app.run(debug=False, port=int(os.environ.get("PORT", 8050)))
+
+
+start_background_jobs()
+
+if __name__ == "__main__":
+    app.run(debug=False, host="0.0.0.0", port=int(os.environ.get("PORT", 8050)))
