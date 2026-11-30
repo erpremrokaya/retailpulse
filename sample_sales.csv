@@ -1,0 +1,1185 @@
+order_id,created_at,product,category,quantity,unit_price,channel
+A1,2026-11-13 08:20:00,Salad bowl,Food,1,10.5,In-store
+A2,2026-11-13 08:56:00,Espresso,Coffee,1,3.0,In-store
+A2,2026-11-13 08:56:00,Bagel,Bakery,1,2.5,Online
+A2,2026-11-13 08:56:00,Salad bowl,Food,2,10.5,In-store
+A3,2026-11-13 09:13:00,Salad bowl,Food,1,10.5,In-store
+A4,2026-11-13 09:53:00,Espresso,Coffee,2,3.0,In-store
+A5,2026-11-13 10:10:00,Bagel,Bakery,2,2.5,Online
+A6,2026-11-13 10:24:00,Espresso,Coffee,1,3.0,In-store
+A6,2026-11-13 10:24:00,Orange juice,Drinks,1,4.0,Online
+A6,2026-11-13 10:24:00,Bagel,Bakery,1,2.5,In-store
+A7,2026-11-13 10:52:00,Bagel,Bakery,2,2.5,Online
+A8,2026-11-13 11:26:00,Salad bowl,Food,2,10.5,Online
+A8,2026-11-13 11:26:00,Orange juice,Drinks,2,4.0,In-store
+A9,2026-11-13 12:01:00,Bagel,Bakery,1,2.5,Online
+A10,2026-11-13 12:27:00,Orange juice,Drinks,2,4.0,Online
+A10,2026-11-13 12:27:00,Salad bowl,Food,1,10.5,In-store
+A11,2026-11-13 12:53:00,Bagel,Bakery,1,2.5,Online
+A11,2026-11-13 12:53:00,Salad bowl,Food,2,10.5,In-store
+A12,2026-11-13 13:33:00,Espresso,Coffee,2,3.0,Online
+A12,2026-11-13 13:33:00,Orange juice,Drinks,2,4.0,Online
+A12,2026-11-13 13:33:00,Bagel,Bakery,1,2.5,In-store
+A13,2026-11-13 14:13:00,Salad bowl,Food,1,10.5,In-store
+A13,2026-11-13 14:13:00,Orange juice,Drinks,2,4.0,Online
+A14,2026-11-13 14:32:00,Salad bowl,Food,1,10.5,Online
+A14,2026-11-13 14:32:00,Orange juice,Drinks,2,4.0,In-store
+A14,2026-11-13 14:32:00,Bagel,Bakery,1,2.5,Online
+A15,2026-11-13 14:43:00,Orange juice,Drinks,1,4.0,In-store
+A16,2026-11-13 15:05:00,Salad bowl,Food,1,10.5,Online
+A16,2026-11-13 15:05:00,Espresso,Coffee,2,3.0,Online
+A17,2026-11-13 15:43:00,Salad bowl,Food,2,10.5,Online
+A18,2026-11-13 16:04:00,Salad bowl,Food,1,10.5,In-store
+A18,2026-11-13 16:04:00,Espresso,Coffee,1,3.0,In-store
+A18,2026-11-13 16:04:00,Orange juice,Drinks,1,4.0,In-store
+A19,2026-11-13 16:29:00,Bagel,Bakery,1,2.5,In-store
+A19,2026-11-13 16:29:00,Salad bowl,Food,2,10.5,Online
+A19,2026-11-13 16:29:00,Orange juice,Drinks,2,4.0,In-store
+A20,2026-11-13 17:01:00,Espresso,Coffee,2,3.0,Online
+A20,2026-11-13 17:01:00,Bagel,Bakery,2,2.5,In-store
+A20,2026-11-13 17:01:00,Orange juice,Drinks,2,4.0,Online
+A21,2026-11-13 17:12:00,Espresso,Coffee,1,3.0,Online
+A22,2026-11-13 17:27:00,Orange juice,Drinks,1,4.0,In-store
+A23,2026-11-13 17:37:00,Bagel,Bakery,2,2.5,In-store
+A23,2026-11-13 17:37:00,Orange juice,Drinks,1,4.0,In-store
+A23,2026-11-13 17:37:00,Espresso,Coffee,2,3.0,In-store
+A24,2026-11-13 18:07:00,Orange juice,Drinks,2,4.0,Online
+A24,2026-11-13 18:07:00,Salad bowl,Food,1,10.5,In-store
+A25,2026-11-13 18:44:00,Salad bowl,Food,2,10.5,Online
+A25,2026-11-13 18:44:00,Bagel,Bakery,1,2.5,In-store
+A26,2026-11-13 18:57:00,Orange juice,Drinks,2,4.0,In-store
+A26,2026-11-13 18:57:00,Salad bowl,Food,1,10.5,In-store
+A26,2026-11-13 18:57:00,Bagel,Bakery,2,2.5,In-store
+A27,2026-11-13 19:29:00,Espresso,Coffee,1,3.0,Online
+A27,2026-11-13 19:29:00,Orange juice,Drinks,2,4.0,In-store
+A27,2026-11-13 19:29:00,Bagel,Bakery,2,2.5,In-store
+A28,2026-11-13 19:56:00,Orange juice,Drinks,1,4.0,In-store
+A28,2026-11-13 19:56:00,Salad bowl,Food,2,10.5,In-store
+A28,2026-11-13 19:56:00,Espresso,Coffee,1,3.0,Online
+A29,2026-11-14 08:17:00,Espresso,Coffee,2,3.0,Online
+A29,2026-11-14 08:17:00,Salad bowl,Food,1,10.5,Online
+A29,2026-11-14 08:17:00,Bagel,Bakery,2,2.5,Online
+A30,2026-11-14 08:57:00,Espresso,Coffee,1,3.0,In-store
+A30,2026-11-14 08:57:00,Salad bowl,Food,2,10.5,In-store
+A31,2026-11-14 09:17:00,Salad bowl,Food,1,10.5,Online
+A32,2026-11-14 09:56:00,Orange juice,Drinks,1,4.0,Online
+A32,2026-11-14 09:56:00,Salad bowl,Food,1,10.5,Online
+A32,2026-11-14 09:56:00,Espresso,Coffee,1,3.0,Online
+A33,2026-11-14 10:31:00,Orange juice,Drinks,2,4.0,Online
+A33,2026-11-14 10:31:00,Espresso,Coffee,1,3.0,In-store
+A33,2026-11-14 10:31:00,Bagel,Bakery,1,2.5,In-store
+A34,2026-11-14 10:41:00,Salad bowl,Food,1,10.5,Online
+A35,2026-11-14 11:12:00,Bagel,Bakery,1,2.5,In-store
+A35,2026-11-14 11:12:00,Orange juice,Drinks,1,4.0,In-store
+A36,2026-11-14 11:38:00,Bagel,Bakery,1,2.5,In-store
+A36,2026-11-14 11:38:00,Salad bowl,Food,2,10.5,In-store
+A36,2026-11-14 11:38:00,Espresso,Coffee,2,3.0,In-store
+A37,2026-11-14 12:12:00,Orange juice,Drinks,1,4.0,In-store
+A37,2026-11-14 12:12:00,Bagel,Bakery,2,2.5,Online
+A37,2026-11-14 12:12:00,Salad bowl,Food,2,10.5,In-store
+A38,2026-11-14 12:39:00,Espresso,Coffee,2,3.0,In-store
+A39,2026-11-14 13:08:00,Bagel,Bakery,1,2.5,In-store
+A40,2026-11-14 13:33:00,Espresso,Coffee,2,3.0,Online
+A40,2026-11-14 13:33:00,Orange juice,Drinks,1,4.0,In-store
+A40,2026-11-14 13:33:00,Salad bowl,Food,1,10.5,In-store
+A41,2026-11-14 13:51:00,Espresso,Coffee,2,3.0,In-store
+A42,2026-11-14 14:25:00,Salad bowl,Food,2,10.5,In-store
+A43,2026-11-14 14:57:00,Salad bowl,Food,2,10.5,In-store
+A43,2026-11-14 14:57:00,Orange juice,Drinks,2,4.0,In-store
+A44,2026-11-14 15:33:00,Bagel,Bakery,1,2.5,Online
+A44,2026-11-14 15:33:00,Salad bowl,Food,2,10.5,Online
+A45,2026-11-14 15:45:00,Bagel,Bakery,1,2.5,Online
+A45,2026-11-14 15:45:00,Salad bowl,Food,1,10.5,In-store
+A45,2026-11-14 15:45:00,Espresso,Coffee,2,3.0,In-store
+A46,2026-11-14 16:03:00,Salad bowl,Food,1,10.5,In-store
+A47,2026-11-14 16:25:00,Bagel,Bakery,1,2.5,In-store
+A47,2026-11-14 16:25:00,Orange juice,Drinks,2,4.0,Online
+A48,2026-11-14 16:45:00,Bagel,Bakery,2,2.5,In-store
+A48,2026-11-14 16:45:00,Salad bowl,Food,2,10.5,In-store
+A49,2026-11-14 17:05:00,Salad bowl,Food,2,10.5,Online
+A49,2026-11-14 17:05:00,Bagel,Bakery,2,2.5,In-store
+A49,2026-11-14 17:05:00,Espresso,Coffee,1,3.0,In-store
+A50,2026-11-14 17:43:00,Espresso,Coffee,2,3.0,Online
+A51,2026-11-14 17:54:00,Orange juice,Drinks,1,4.0,Online
+A52,2026-11-14 18:31:00,Orange juice,Drinks,2,4.0,Online
+A52,2026-11-14 18:31:00,Bagel,Bakery,1,2.5,Online
+A52,2026-11-14 18:31:00,Espresso,Coffee,1,3.0,In-store
+A53,2026-11-14 18:54:00,Orange juice,Drinks,1,4.0,In-store
+A54,2026-11-14 19:29:00,Espresso,Coffee,1,3.0,In-store
+A54,2026-11-14 19:29:00,Orange juice,Drinks,2,4.0,In-store
+A55,2026-11-14 19:53:00,Orange juice,Drinks,2,4.0,Online
+A56,2026-11-15 08:22:00,Espresso,Coffee,1,3.0,In-store
+A57,2026-11-15 08:37:00,Espresso,Coffee,1,3.0,Online
+A57,2026-11-15 08:37:00,Salad bowl,Food,2,10.5,In-store
+A58,2026-11-15 08:56:00,Bagel,Bakery,2,2.5,In-store
+A58,2026-11-15 08:56:00,Salad bowl,Food,2,10.5,In-store
+A59,2026-11-15 09:06:00,Bagel,Bakery,2,2.5,In-store
+A60,2026-11-15 09:45:00,Espresso,Coffee,2,3.0,Online
+A60,2026-11-15 09:45:00,Orange juice,Drinks,2,4.0,Online
+A61,2026-11-15 10:17:00,Bagel,Bakery,2,2.5,In-store
+A62,2026-11-15 10:53:00,Bagel,Bakery,1,2.5,In-store
+A62,2026-11-15 10:53:00,Salad bowl,Food,1,10.5,In-store
+A62,2026-11-15 10:53:00,Orange juice,Drinks,2,4.0,Online
+A63,2026-11-15 11:08:00,Espresso,Coffee,2,3.0,Online
+A64,2026-11-15 11:37:00,Orange juice,Drinks,1,4.0,Online
+A65,2026-11-15 11:52:00,Orange juice,Drinks,2,4.0,In-store
+A66,2026-11-15 12:10:00,Orange juice,Drinks,2,4.0,In-store
+A66,2026-11-15 12:10:00,Salad bowl,Food,1,10.5,Online
+A67,2026-11-15 12:26:00,Bagel,Bakery,2,2.5,Online
+A67,2026-11-15 12:26:00,Espresso,Coffee,1,3.0,Online
+A68,2026-11-15 12:44:00,Bagel,Bakery,1,2.5,Online
+A68,2026-11-15 12:44:00,Espresso,Coffee,1,3.0,In-store
+A68,2026-11-15 12:44:00,Orange juice,Drinks,2,4.0,In-store
+A69,2026-11-15 13:06:00,Orange juice,Drinks,2,4.0,In-store
+A70,2026-11-15 13:18:00,Bagel,Bakery,2,2.5,Online
+A70,2026-11-15 13:18:00,Orange juice,Drinks,1,4.0,Online
+A70,2026-11-15 13:18:00,Salad bowl,Food,1,10.5,In-store
+A71,2026-11-15 13:54:00,Salad bowl,Food,1,10.5,In-store
+A71,2026-11-15 13:54:00,Orange juice,Drinks,1,4.0,In-store
+A71,2026-11-15 13:54:00,Espresso,Coffee,1,3.0,In-store
+A72,2026-11-15 14:24:00,Espresso,Coffee,2,3.0,In-store
+A72,2026-11-15 14:24:00,Bagel,Bakery,1,2.5,In-store
+A73,2026-11-15 14:49:00,Espresso,Coffee,1,3.0,In-store
+A73,2026-11-15 14:49:00,Bagel,Bakery,1,2.5,Online
+A74,2026-11-15 15:07:00,Orange juice,Drinks,1,4.0,In-store
+A75,2026-11-15 15:24:00,Salad bowl,Food,1,10.5,Online
+A75,2026-11-15 15:24:00,Bagel,Bakery,2,2.5,In-store
+A75,2026-11-15 15:24:00,Orange juice,Drinks,1,4.0,In-store
+A76,2026-11-15 15:53:00,Orange juice,Drinks,2,4.0,Online
+A77,2026-11-15 16:22:00,Bagel,Bakery,1,2.5,Online
+A77,2026-11-15 16:22:00,Espresso,Coffee,2,3.0,In-store
+A77,2026-11-15 16:22:00,Salad bowl,Food,1,10.5,Online
+A78,2026-11-15 16:41:00,Orange juice,Drinks,2,4.0,In-store
+A78,2026-11-15 16:41:00,Bagel,Bakery,1,2.5,Online
+A78,2026-11-15 16:41:00,Salad bowl,Food,1,10.5,Online
+A79,2026-11-15 16:51:00,Salad bowl,Food,2,10.5,Online
+A79,2026-11-15 16:51:00,Espresso,Coffee,2,3.0,In-store
+A80,2026-11-15 17:30:00,Espresso,Coffee,1,3.0,In-store
+A81,2026-11-15 18:03:00,Orange juice,Drinks,2,4.0,In-store
+A81,2026-11-15 18:03:00,Bagel,Bakery,2,2.5,In-store
+A81,2026-11-15 18:03:00,Espresso,Coffee,2,3.0,Online
+A82,2026-11-15 18:25:00,Bagel,Bakery,1,2.5,Online
+A83,2026-11-15 18:56:00,Salad bowl,Food,1,10.5,Online
+A83,2026-11-15 18:56:00,Bagel,Bakery,2,2.5,Online
+A84,2026-11-15 19:16:00,Orange juice,Drinks,1,4.0,Online
+A85,2026-11-15 19:50:00,Salad bowl,Food,1,10.5,In-store
+A85,2026-11-15 19:50:00,Espresso,Coffee,2,3.0,Online
+A86,2026-11-16 08:11:00,Salad bowl,Food,2,10.5,In-store
+A87,2026-11-16 08:32:00,Orange juice,Drinks,2,4.0,In-store
+A87,2026-11-16 08:32:00,Espresso,Coffee,1,3.0,Online
+A88,2026-11-16 09:02:00,Bagel,Bakery,2,2.5,Online
+A89,2026-11-16 09:28:00,Bagel,Bakery,2,2.5,In-store
+A89,2026-11-16 09:28:00,Salad bowl,Food,2,10.5,In-store
+A90,2026-11-16 10:01:00,Espresso,Coffee,2,3.0,Online
+A91,2026-11-16 10:30:00,Orange juice,Drinks,2,4.0,In-store
+A92,2026-11-16 11:09:00,Bagel,Bakery,2,2.5,Online
+A92,2026-11-16 11:09:00,Espresso,Coffee,2,3.0,Online
+A92,2026-11-16 11:09:00,Salad bowl,Food,2,10.5,Online
+A93,2026-11-16 11:31:00,Bagel,Bakery,2,2.5,In-store
+A93,2026-11-16 11:31:00,Salad bowl,Food,1,10.5,In-store
+A93,2026-11-16 11:31:00,Orange juice,Drinks,1,4.0,In-store
+A94,2026-11-16 11:57:00,Bagel,Bakery,2,2.5,Online
+A94,2026-11-16 11:57:00,Salad bowl,Food,2,10.5,In-store
+A95,2026-11-16 12:24:00,Bagel,Bakery,1,2.5,In-store
+A96,2026-11-16 12:44:00,Espresso,Coffee,2,3.0,Online
+A96,2026-11-16 12:44:00,Bagel,Bakery,1,2.5,In-store
+A96,2026-11-16 12:44:00,Salad bowl,Food,2,10.5,Online
+A97,2026-11-16 13:07:00,Bagel,Bakery,2,2.5,In-store
+A97,2026-11-16 13:07:00,Salad bowl,Food,2,10.5,Online
+A97,2026-11-16 13:07:00,Orange juice,Drinks,2,4.0,In-store
+A98,2026-11-16 13:38:00,Bagel,Bakery,1,2.5,Online
+A98,2026-11-16 13:38:00,Espresso,Coffee,2,3.0,Online
+A98,2026-11-16 13:38:00,Salad bowl,Food,2,10.5,Online
+A99,2026-11-16 14:15:00,Bagel,Bakery,1,2.5,Online
+A100,2026-11-16 14:47:00,Salad bowl,Food,1,10.5,Online
+A100,2026-11-16 14:47:00,Espresso,Coffee,2,3.0,Online
+A101,2026-11-16 15:04:00,Bagel,Bakery,1,2.5,In-store
+A102,2026-11-16 15:30:00,Espresso,Coffee,1,3.0,In-store
+A102,2026-11-16 15:30:00,Orange juice,Drinks,1,4.0,In-store
+A102,2026-11-16 15:30:00,Bagel,Bakery,1,2.5,In-store
+A103,2026-11-16 16:00:00,Orange juice,Drinks,2,4.0,In-store
+A103,2026-11-16 16:00:00,Espresso,Coffee,1,3.0,In-store
+A103,2026-11-16 16:00:00,Bagel,Bakery,2,2.5,In-store
+A104,2026-11-16 16:22:00,Bagel,Bakery,1,2.5,In-store
+A104,2026-11-16 16:22:00,Orange juice,Drinks,2,4.0,Online
+A105,2026-11-16 16:40:00,Bagel,Bakery,1,2.5,In-store
+A105,2026-11-16 16:40:00,Salad bowl,Food,1,10.5,Online
+A106,2026-11-16 17:12:00,Orange juice,Drinks,1,4.0,Online
+A106,2026-11-16 17:12:00,Espresso,Coffee,2,3.0,In-store
+A106,2026-11-16 17:12:00,Salad bowl,Food,2,10.5,In-store
+A107,2026-11-16 17:43:00,Orange juice,Drinks,2,4.0,In-store
+A107,2026-11-16 17:43:00,Espresso,Coffee,2,3.0,Online
+A108,2026-11-16 18:04:00,Salad bowl,Food,2,10.5,In-store
+A108,2026-11-16 18:04:00,Espresso,Coffee,1,3.0,Online
+A108,2026-11-16 18:04:00,Orange juice,Drinks,1,4.0,Online
+A109,2026-11-16 18:38:00,Bagel,Bakery,2,2.5,In-store
+A110,2026-11-16 18:56:00,Espresso,Coffee,2,3.0,In-store
+A110,2026-11-16 18:56:00,Orange juice,Drinks,1,4.0,Online
+A111,2026-11-16 19:19:00,Espresso,Coffee,2,3.0,In-store
+A111,2026-11-16 19:19:00,Orange juice,Drinks,1,4.0,In-store
+A111,2026-11-16 19:19:00,Salad bowl,Food,1,10.5,Online
+A112,2026-11-16 19:30:00,Espresso,Coffee,2,3.0,Online
+A112,2026-11-16 19:30:00,Salad bowl,Food,1,10.5,In-store
+A112,2026-11-16 19:30:00,Bagel,Bakery,1,2.5,Online
+A113,2026-11-16 19:46:00,Salad bowl,Food,1,10.5,Online
+A114,2026-11-17 08:17:00,Salad bowl,Food,2,10.5,In-store
+A114,2026-11-17 08:17:00,Bagel,Bakery,1,2.5,In-store
+A114,2026-11-17 08:17:00,Orange juice,Drinks,1,4.0,Online
+A115,2026-11-17 08:29:00,Salad bowl,Food,1,10.5,Online
+A115,2026-11-17 08:29:00,Espresso,Coffee,2,3.0,Online
+A116,2026-11-17 09:05:00,Espresso,Coffee,2,3.0,In-store
+A116,2026-11-17 09:05:00,Salad bowl,Food,2,10.5,Online
+A117,2026-11-17 09:21:00,Orange juice,Drinks,2,4.0,In-store
+A117,2026-11-17 09:21:00,Salad bowl,Food,2,10.5,In-store
+A118,2026-11-17 09:56:00,Salad bowl,Food,1,10.5,Online
+A118,2026-11-17 09:56:00,Espresso,Coffee,1,3.0,In-store
+A118,2026-11-17 09:56:00,Bagel,Bakery,2,2.5,In-store
+A119,2026-11-17 10:29:00,Orange juice,Drinks,2,4.0,Online
+A120,2026-11-17 10:49:00,Espresso,Coffee,2,3.0,Online
+A120,2026-11-17 10:49:00,Bagel,Bakery,1,2.5,In-store
+A120,2026-11-17 10:49:00,Orange juice,Drinks,1,4.0,In-store
+A121,2026-11-17 11:02:00,Salad bowl,Food,2,10.5,Online
+A121,2026-11-17 11:02:00,Bagel,Bakery,2,2.5,In-store
+A122,2026-11-17 11:41:00,Bagel,Bakery,2,2.5,In-store
+A122,2026-11-17 11:41:00,Espresso,Coffee,1,3.0,Online
+A123,2026-11-17 12:18:00,Salad bowl,Food,1,10.5,In-store
+A123,2026-11-17 12:18:00,Bagel,Bakery,2,2.5,In-store
+A124,2026-11-17 12:35:00,Espresso,Coffee,1,3.0,Online
+A124,2026-11-17 12:35:00,Orange juice,Drinks,2,4.0,In-store
+A125,2026-11-17 12:58:00,Espresso,Coffee,2,3.0,In-store
+A126,2026-11-17 13:14:00,Salad bowl,Food,2,10.5,Online
+A127,2026-11-17 13:29:00,Bagel,Bakery,2,2.5,Online
+A128,2026-11-17 13:58:00,Bagel,Bakery,2,2.5,Online
+A128,2026-11-17 13:58:00,Orange juice,Drinks,2,4.0,Online
+A128,2026-11-17 13:58:00,Espresso,Coffee,2,3.0,Online
+A129,2026-11-17 14:31:00,Bagel,Bakery,1,2.5,In-store
+A129,2026-11-17 14:31:00,Salad bowl,Food,1,10.5,In-store
+A130,2026-11-17 14:45:00,Bagel,Bakery,1,2.5,Online
+A130,2026-11-17 14:45:00,Salad bowl,Food,2,10.5,In-store
+A131,2026-11-17 15:11:00,Bagel,Bakery,2,2.5,In-store
+A131,2026-11-17 15:11:00,Orange juice,Drinks,1,4.0,In-store
+A131,2026-11-17 15:11:00,Espresso,Coffee,2,3.0,In-store
+A132,2026-11-17 15:47:00,Orange juice,Drinks,2,4.0,In-store
+A132,2026-11-17 15:47:00,Espresso,Coffee,1,3.0,In-store
+A133,2026-11-17 16:03:00,Bagel,Bakery,1,2.5,Online
+A133,2026-11-17 16:03:00,Espresso,Coffee,2,3.0,In-store
+A133,2026-11-17 16:03:00,Salad bowl,Food,1,10.5,Online
+A134,2026-11-17 16:19:00,Orange juice,Drinks,2,4.0,In-store
+A135,2026-11-17 16:30:00,Orange juice,Drinks,1,4.0,In-store
+A136,2026-11-17 17:06:00,Orange juice,Drinks,2,4.0,Online
+A137,2026-11-17 17:21:00,Orange juice,Drinks,1,4.0,Online
+A137,2026-11-17 17:21:00,Espresso,Coffee,2,3.0,In-store
+A137,2026-11-17 17:21:00,Salad bowl,Food,2,10.5,In-store
+A138,2026-11-17 17:56:00,Bagel,Bakery,1,2.5,In-store
+A138,2026-11-17 17:56:00,Orange juice,Drinks,2,4.0,Online
+A139,2026-11-17 18:19:00,Orange juice,Drinks,1,4.0,Online
+A139,2026-11-17 18:19:00,Bagel,Bakery,2,2.5,Online
+A140,2026-11-17 18:42:00,Orange juice,Drinks,1,4.0,Online
+A141,2026-11-17 19:15:00,Bagel,Bakery,2,2.5,In-store
+A141,2026-11-17 19:15:00,Espresso,Coffee,2,3.0,In-store
+A142,2026-11-17 19:51:00,Salad bowl,Food,2,10.5,Online
+A143,2026-11-18 08:25:00,Bagel,Bakery,1,2.5,In-store
+A144,2026-11-18 08:52:00,Salad bowl,Food,1,10.5,Online
+A145,2026-11-18 09:25:00,Bagel,Bakery,2,2.5,In-store
+A145,2026-11-18 09:25:00,Espresso,Coffee,1,3.0,In-store
+A145,2026-11-18 09:25:00,Salad bowl,Food,1,10.5,Online
+A146,2026-11-18 09:50:00,Orange juice,Drinks,1,4.0,In-store
+A147,2026-11-18 10:29:00,Orange juice,Drinks,2,4.0,In-store
+A147,2026-11-18 10:29:00,Espresso,Coffee,1,3.0,In-store
+A148,2026-11-18 10:58:00,Bagel,Bakery,1,2.5,In-store
+A148,2026-11-18 10:58:00,Salad bowl,Food,1,10.5,Online
+A149,2026-11-18 11:38:00,Bagel,Bakery,1,2.5,In-store
+A149,2026-11-18 11:38:00,Salad bowl,Food,1,10.5,In-store
+A149,2026-11-18 11:38:00,Orange juice,Drinks,1,4.0,In-store
+A150,2026-11-18 12:09:00,Espresso,Coffee,2,3.0,Online
+A150,2026-11-18 12:09:00,Bagel,Bakery,2,2.5,Online
+A151,2026-11-18 12:37:00,Salad bowl,Food,2,10.5,Online
+A152,2026-11-18 13:01:00,Salad bowl,Food,1,10.5,Online
+A152,2026-11-18 13:01:00,Espresso,Coffee,2,3.0,In-store
+A152,2026-11-18 13:01:00,Orange juice,Drinks,2,4.0,Online
+A153,2026-11-18 13:37:00,Salad bowl,Food,2,10.5,In-store
+A154,2026-11-18 13:49:00,Orange juice,Drinks,2,4.0,Online
+A155,2026-11-18 14:01:00,Espresso,Coffee,1,3.0,In-store
+A155,2026-11-18 14:01:00,Salad bowl,Food,2,10.5,In-store
+A156,2026-11-18 14:12:00,Salad bowl,Food,1,10.5,In-store
+A156,2026-11-18 14:12:00,Orange juice,Drinks,1,4.0,In-store
+A156,2026-11-18 14:12:00,Espresso,Coffee,1,3.0,Online
+A157,2026-11-18 14:31:00,Bagel,Bakery,1,2.5,Online
+A158,2026-11-18 15:00:00,Bagel,Bakery,2,2.5,Online
+A158,2026-11-18 15:00:00,Salad bowl,Food,1,10.5,Online
+A159,2026-11-18 15:26:00,Bagel,Bakery,2,2.5,In-store
+A159,2026-11-18 15:26:00,Orange juice,Drinks,2,4.0,Online
+A160,2026-11-18 15:37:00,Bagel,Bakery,2,2.5,In-store
+A161,2026-11-18 16:07:00,Orange juice,Drinks,1,4.0,Online
+A161,2026-11-18 16:07:00,Bagel,Bakery,1,2.5,In-store
+A162,2026-11-18 16:37:00,Salad bowl,Food,1,10.5,Online
+A162,2026-11-18 16:37:00,Orange juice,Drinks,2,4.0,Online
+A163,2026-11-18 16:55:00,Orange juice,Drinks,1,4.0,Online
+A163,2026-11-18 16:55:00,Salad bowl,Food,2,10.5,In-store
+A164,2026-11-18 17:19:00,Bagel,Bakery,1,2.5,Online
+A165,2026-11-18 17:55:00,Orange juice,Drinks,1,4.0,In-store
+A165,2026-11-18 17:55:00,Bagel,Bakery,1,2.5,In-store
+A165,2026-11-18 17:55:00,Salad bowl,Food,2,10.5,Online
+A166,2026-11-18 18:18:00,Orange juice,Drinks,2,4.0,In-store
+A166,2026-11-18 18:18:00,Espresso,Coffee,1,3.0,In-store
+A166,2026-11-18 18:18:00,Salad bowl,Food,1,10.5,In-store
+A167,2026-11-18 18:46:00,Orange juice,Drinks,2,4.0,In-store
+A167,2026-11-18 18:46:00,Espresso,Coffee,2,3.0,Online
+A168,2026-11-18 19:14:00,Bagel,Bakery,2,2.5,Online
+A169,2026-11-18 19:29:00,Espresso,Coffee,1,3.0,In-store
+A170,2026-11-18 19:53:00,Espresso,Coffee,1,3.0,Online
+A171,2026-11-19 08:15:00,Espresso,Coffee,2,3.0,Online
+A171,2026-11-19 08:15:00,Salad bowl,Food,2,10.5,In-store
+A172,2026-11-19 08:30:00,Espresso,Coffee,1,3.0,In-store
+A173,2026-11-19 08:52:00,Bagel,Bakery,1,2.5,In-store
+A174,2026-11-19 09:31:00,Espresso,Coffee,1,3.0,In-store
+A175,2026-11-19 09:54:00,Salad bowl,Food,1,10.5,Online
+A176,2026-11-19 10:06:00,Espresso,Coffee,2,3.0,In-store
+A176,2026-11-19 10:06:00,Orange juice,Drinks,2,4.0,Online
+A177,2026-11-19 10:39:00,Espresso,Coffee,2,3.0,In-store
+A177,2026-11-19 10:39:00,Orange juice,Drinks,1,4.0,In-store
+A178,2026-11-19 10:57:00,Espresso,Coffee,1,3.0,Online
+A179,2026-11-19 11:35:00,Orange juice,Drinks,2,4.0,Online
+A179,2026-11-19 11:35:00,Salad bowl,Food,2,10.5,Online
+A179,2026-11-19 11:35:00,Espresso,Coffee,1,3.0,In-store
+A180,2026-11-19 12:13:00,Espresso,Coffee,1,3.0,In-store
+A180,2026-11-19 12:13:00,Salad bowl,Food,1,10.5,Online
+A180,2026-11-19 12:13:00,Bagel,Bakery,1,2.5,Online
+A181,2026-11-19 12:33:00,Bagel,Bakery,2,2.5,In-store
+A181,2026-11-19 12:33:00,Salad bowl,Food,1,10.5,Online
+A181,2026-11-19 12:33:00,Orange juice,Drinks,1,4.0,Online
+A182,2026-11-19 13:08:00,Salad bowl,Food,1,10.5,In-store
+A183,2026-11-19 13:22:00,Espresso,Coffee,1,3.0,In-store
+A184,2026-11-19 13:51:00,Orange juice,Drinks,1,4.0,In-store
+A185,2026-11-19 14:01:00,Bagel,Bakery,1,2.5,In-store
+A186,2026-11-19 14:34:00,Espresso,Coffee,2,3.0,In-store
+A187,2026-11-19 15:10:00,Espresso,Coffee,1,3.0,In-store
+A187,2026-11-19 15:10:00,Orange juice,Drinks,1,4.0,In-store
+A187,2026-11-19 15:10:00,Bagel,Bakery,1,2.5,In-store
+A188,2026-11-19 15:21:00,Espresso,Coffee,2,3.0,In-store
+A188,2026-11-19 15:21:00,Orange juice,Drinks,1,4.0,In-store
+A188,2026-11-19 15:21:00,Bagel,Bakery,1,2.5,Online
+A189,2026-11-19 15:41:00,Salad bowl,Food,1,10.5,Online
+A189,2026-11-19 15:41:00,Bagel,Bakery,2,2.5,Online
+A190,2026-11-19 15:52:00,Orange juice,Drinks,2,4.0,In-store
+A190,2026-11-19 15:52:00,Bagel,Bakery,2,2.5,In-store
+A190,2026-11-19 15:52:00,Salad bowl,Food,2,10.5,In-store
+A191,2026-11-19 16:13:00,Espresso,Coffee,1,3.0,In-store
+A191,2026-11-19 16:13:00,Orange juice,Drinks,2,4.0,In-store
+A192,2026-11-19 16:36:00,Bagel,Bakery,2,2.5,In-store
+A193,2026-11-19 16:46:00,Salad bowl,Food,2,10.5,In-store
+A193,2026-11-19 16:46:00,Espresso,Coffee,2,3.0,Online
+A194,2026-11-19 17:26:00,Orange juice,Drinks,2,4.0,In-store
+A194,2026-11-19 17:26:00,Salad bowl,Food,1,10.5,Online
+A194,2026-11-19 17:26:00,Espresso,Coffee,1,3.0,In-store
+A195,2026-11-19 18:06:00,Espresso,Coffee,2,3.0,Online
+A195,2026-11-19 18:06:00,Bagel,Bakery,1,2.5,Online
+A195,2026-11-19 18:06:00,Salad bowl,Food,2,10.5,In-store
+A196,2026-11-19 18:29:00,Espresso,Coffee,2,3.0,Online
+A196,2026-11-19 18:29:00,Bagel,Bakery,2,2.5,In-store
+A196,2026-11-19 18:29:00,Salad bowl,Food,2,10.5,In-store
+A197,2026-11-19 19:09:00,Bagel,Bakery,1,2.5,Online
+A197,2026-11-19 19:09:00,Orange juice,Drinks,2,4.0,In-store
+A198,2026-11-19 19:46:00,Orange juice,Drinks,2,4.0,Online
+A198,2026-11-19 19:46:00,Espresso,Coffee,2,3.0,In-store
+A199,2026-11-20 08:00:00,Salad bowl,Food,1,10.5,In-store
+A199,2026-11-20 08:00:00,Orange juice,Drinks,2,4.0,Online
+A200,2026-11-20 08:34:00,Bagel,Bakery,1,2.5,Online
+A200,2026-11-20 08:34:00,Orange juice,Drinks,2,4.0,In-store
+A200,2026-11-20 08:34:00,Espresso,Coffee,1,3.0,Online
+A201,2026-11-20 09:14:00,Orange juice,Drinks,1,4.0,In-store
+A202,2026-11-20 09:54:00,Espresso,Coffee,1,3.0,In-store
+A202,2026-11-20 09:54:00,Salad bowl,Food,2,10.5,Online
+A202,2026-11-20 09:54:00,Bagel,Bakery,2,2.5,Online
+A203,2026-11-20 10:10:00,Espresso,Coffee,2,3.0,In-store
+A204,2026-11-20 10:48:00,Salad bowl,Food,1,10.5,Online
+A204,2026-11-20 10:48:00,Espresso,Coffee,2,3.0,In-store
+A205,2026-11-20 11:14:00,Orange juice,Drinks,1,4.0,Online
+A205,2026-11-20 11:14:00,Bagel,Bakery,2,2.5,In-store
+A205,2026-11-20 11:14:00,Espresso,Coffee,1,3.0,Online
+A206,2026-11-20 11:46:00,Salad bowl,Food,1,10.5,In-store
+A206,2026-11-20 11:46:00,Espresso,Coffee,2,3.0,Online
+A206,2026-11-20 11:46:00,Orange juice,Drinks,2,4.0,Online
+A207,2026-11-20 12:16:00,Espresso,Coffee,2,3.0,In-store
+A207,2026-11-20 12:16:00,Bagel,Bakery,2,2.5,Online
+A207,2026-11-20 12:16:00,Salad bowl,Food,2,10.5,Online
+A208,2026-11-20 12:26:00,Salad bowl,Food,2,10.5,In-store
+A208,2026-11-20 12:26:00,Orange juice,Drinks,2,4.0,Online
+A208,2026-11-20 12:26:00,Espresso,Coffee,1,3.0,In-store
+A209,2026-11-20 12:44:00,Bagel,Bakery,2,2.5,In-store
+A209,2026-11-20 12:44:00,Espresso,Coffee,2,3.0,In-store
+A209,2026-11-20 12:44:00,Orange juice,Drinks,2,4.0,In-store
+A210,2026-11-20 13:14:00,Orange juice,Drinks,2,4.0,In-store
+A210,2026-11-20 13:14:00,Bagel,Bakery,1,2.5,Online
+A211,2026-11-20 13:40:00,Orange juice,Drinks,1,4.0,Online
+A212,2026-11-20 13:58:00,Salad bowl,Food,1,10.5,In-store
+A212,2026-11-20 13:58:00,Espresso,Coffee,2,3.0,Online
+A213,2026-11-20 14:28:00,Orange juice,Drinks,1,4.0,In-store
+A213,2026-11-20 14:28:00,Salad bowl,Food,2,10.5,Online
+A213,2026-11-20 14:28:00,Bagel,Bakery,1,2.5,Online
+A214,2026-11-20 14:52:00,Bagel,Bakery,1,2.5,In-store
+A215,2026-11-20 15:27:00,Bagel,Bakery,1,2.5,Online
+A215,2026-11-20 15:27:00,Salad bowl,Food,2,10.5,Online
+A215,2026-11-20 15:27:00,Espresso,Coffee,2,3.0,In-store
+A216,2026-11-20 16:01:00,Orange juice,Drinks,2,4.0,Online
+A216,2026-11-20 16:01:00,Espresso,Coffee,2,3.0,Online
+A217,2026-11-20 16:32:00,Salad bowl,Food,1,10.5,Online
+A218,2026-11-20 16:53:00,Orange juice,Drinks,2,4.0,Online
+A219,2026-11-20 17:18:00,Espresso,Coffee,2,3.0,In-store
+A219,2026-11-20 17:18:00,Orange juice,Drinks,2,4.0,Online
+A220,2026-11-20 17:29:00,Orange juice,Drinks,1,4.0,Online
+A221,2026-11-20 17:59:00,Espresso,Coffee,1,3.0,In-store
+A221,2026-11-20 17:59:00,Orange juice,Drinks,2,4.0,Online
+A221,2026-11-20 17:59:00,Salad bowl,Food,1,10.5,In-store
+A222,2026-11-20 18:36:00,Bagel,Bakery,2,2.5,Online
+A223,2026-11-20 19:11:00,Bagel,Bakery,2,2.5,In-store
+A224,2026-11-20 19:40:00,Espresso,Coffee,1,3.0,Online
+A224,2026-11-20 19:40:00,Orange juice,Drinks,1,4.0,In-store
+A224,2026-11-20 19:40:00,Bagel,Bakery,2,2.5,In-store
+A225,2026-11-21 08:07:00,Orange juice,Drinks,2,4.0,In-store
+A226,2026-11-21 08:43:00,Salad bowl,Food,2,10.5,In-store
+A227,2026-11-21 09:08:00,Bagel,Bakery,2,2.5,In-store
+A227,2026-11-21 09:08:00,Orange juice,Drinks,2,4.0,In-store
+A228,2026-11-21 09:35:00,Espresso,Coffee,2,3.0,Online
+A228,2026-11-21 09:35:00,Salad bowl,Food,2,10.5,Online
+A228,2026-11-21 09:35:00,Bagel,Bakery,2,2.5,Online
+A229,2026-11-21 09:58:00,Espresso,Coffee,1,3.0,In-store
+A229,2026-11-21 09:58:00,Salad bowl,Food,1,10.5,Online
+A229,2026-11-21 09:58:00,Bagel,Bakery,1,2.5,Online
+A230,2026-11-21 10:23:00,Espresso,Coffee,1,3.0,Online
+A231,2026-11-21 10:53:00,Orange juice,Drinks,1,4.0,Online
+A232,2026-11-21 11:13:00,Bagel,Bakery,2,2.5,Online
+A232,2026-11-21 11:13:00,Salad bowl,Food,2,10.5,Online
+A233,2026-11-21 11:40:00,Orange juice,Drinks,2,4.0,Online
+A234,2026-11-21 12:16:00,Salad bowl,Food,2,10.5,Online
+A234,2026-11-21 12:16:00,Bagel,Bakery,1,2.5,Online
+A235,2026-11-21 12:51:00,Orange juice,Drinks,1,4.0,Online
+A236,2026-11-21 13:23:00,Bagel,Bakery,1,2.5,In-store
+A236,2026-11-21 13:23:00,Orange juice,Drinks,2,4.0,Online
+A237,2026-11-21 13:50:00,Espresso,Coffee,1,3.0,In-store
+A237,2026-11-21 13:50:00,Bagel,Bakery,1,2.5,In-store
+A237,2026-11-21 13:50:00,Orange juice,Drinks,2,4.0,In-store
+A238,2026-11-21 14:25:00,Salad bowl,Food,1,10.5,In-store
+A238,2026-11-21 14:25:00,Orange juice,Drinks,1,4.0,Online
+A238,2026-11-21 14:25:00,Espresso,Coffee,1,3.0,In-store
+A239,2026-11-21 14:56:00,Espresso,Coffee,2,3.0,In-store
+A240,2026-11-21 15:35:00,Espresso,Coffee,2,3.0,Online
+A240,2026-11-21 15:35:00,Bagel,Bakery,2,2.5,In-store
+A240,2026-11-21 15:35:00,Salad bowl,Food,2,10.5,In-store
+A241,2026-11-21 15:55:00,Salad bowl,Food,1,10.5,Online
+A242,2026-11-21 16:23:00,Espresso,Coffee,2,3.0,Online
+A242,2026-11-21 16:23:00,Salad bowl,Food,1,10.5,In-store
+A242,2026-11-21 16:23:00,Bagel,Bakery,2,2.5,In-store
+A243,2026-11-21 16:48:00,Espresso,Coffee,2,3.0,In-store
+A243,2026-11-21 16:48:00,Salad bowl,Food,1,10.5,In-store
+A244,2026-11-21 17:11:00,Espresso,Coffee,1,3.0,In-store
+A245,2026-11-21 17:27:00,Bagel,Bakery,2,2.5,In-store
+A246,2026-11-21 17:45:00,Bagel,Bakery,1,2.5,Online
+A246,2026-11-21 17:45:00,Salad bowl,Food,1,10.5,In-store
+A246,2026-11-21 17:45:00,Espresso,Coffee,2,3.0,Online
+A247,2026-11-21 18:09:00,Orange juice,Drinks,1,4.0,In-store
+A247,2026-11-21 18:09:00,Espresso,Coffee,1,3.0,In-store
+A247,2026-11-21 18:09:00,Salad bowl,Food,2,10.5,Online
+A248,2026-11-21 18:28:00,Bagel,Bakery,2,2.5,Online
+A248,2026-11-21 18:28:00,Salad bowl,Food,2,10.5,Online
+A248,2026-11-21 18:28:00,Espresso,Coffee,1,3.0,In-store
+A249,2026-11-21 19:08:00,Orange juice,Drinks,1,4.0,Online
+A250,2026-11-21 19:33:00,Salad bowl,Food,2,10.5,Online
+A250,2026-11-21 19:33:00,Bagel,Bakery,2,2.5,In-store
+A251,2026-11-22 08:02:00,Orange juice,Drinks,1,4.0,Online
+A251,2026-11-22 08:02:00,Salad bowl,Food,2,10.5,In-store
+A251,2026-11-22 08:02:00,Espresso,Coffee,2,3.0,Online
+A252,2026-11-22 08:33:00,Bagel,Bakery,2,2.5,In-store
+A252,2026-11-22 08:33:00,Salad bowl,Food,2,10.5,Online
+A253,2026-11-22 08:51:00,Bagel,Bakery,1,2.5,Online
+A253,2026-11-22 08:51:00,Orange juice,Drinks,1,4.0,In-store
+A254,2026-11-22 09:09:00,Salad bowl,Food,2,10.5,Online
+A254,2026-11-22 09:09:00,Bagel,Bakery,1,2.5,In-store
+A254,2026-11-22 09:09:00,Espresso,Coffee,2,3.0,In-store
+A255,2026-11-22 09:40:00,Salad bowl,Food,1,10.5,Online
+A255,2026-11-22 09:40:00,Orange juice,Drinks,1,4.0,Online
+A256,2026-11-22 10:04:00,Espresso,Coffee,1,3.0,In-store
+A256,2026-11-22 10:04:00,Orange juice,Drinks,2,4.0,Online
+A256,2026-11-22 10:04:00,Bagel,Bakery,2,2.5,Online
+A257,2026-11-22 10:30:00,Bagel,Bakery,1,2.5,In-store
+A257,2026-11-22 10:30:00,Espresso,Coffee,1,3.0,Online
+A257,2026-11-22 10:30:00,Orange juice,Drinks,2,4.0,Online
+A258,2026-11-22 10:52:00,Bagel,Bakery,2,2.5,Online
+A258,2026-11-22 10:52:00,Espresso,Coffee,1,3.0,Online
+A258,2026-11-22 10:52:00,Orange juice,Drinks,2,4.0,In-store
+A259,2026-11-22 11:06:00,Espresso,Coffee,2,3.0,In-store
+A259,2026-11-22 11:06:00,Bagel,Bakery,1,2.5,In-store
+A260,2026-11-22 11:22:00,Salad bowl,Food,2,10.5,Online
+A260,2026-11-22 11:22:00,Orange juice,Drinks,2,4.0,In-store
+A260,2026-11-22 11:22:00,Espresso,Coffee,2,3.0,In-store
+A261,2026-11-22 11:40:00,Orange juice,Drinks,1,4.0,In-store
+A262,2026-11-22 12:02:00,Espresso,Coffee,1,3.0,In-store
+A263,2026-11-22 12:29:00,Salad bowl,Food,1,10.5,Online
+A263,2026-11-22 12:29:00,Bagel,Bakery,1,2.5,In-store
+A264,2026-11-22 12:47:00,Bagel,Bakery,1,2.5,Online
+A264,2026-11-22 12:47:00,Orange juice,Drinks,1,4.0,Online
+A265,2026-11-22 13:24:00,Orange juice,Drinks,1,4.0,In-store
+A266,2026-11-22 13:39:00,Orange juice,Drinks,2,4.0,In-store
+A267,2026-11-22 14:17:00,Espresso,Coffee,2,3.0,In-store
+A267,2026-11-22 14:17:00,Salad bowl,Food,1,10.5,In-store
+A267,2026-11-22 14:17:00,Bagel,Bakery,2,2.5,In-store
+A268,2026-11-22 14:57:00,Orange juice,Drinks,2,4.0,In-store
+A269,2026-11-22 15:22:00,Orange juice,Drinks,2,4.0,In-store
+A269,2026-11-22 15:22:00,Bagel,Bakery,2,2.5,Online
+A270,2026-11-22 15:44:00,Salad bowl,Food,1,10.5,In-store
+A271,2026-11-22 16:23:00,Espresso,Coffee,1,3.0,In-store
+A271,2026-11-22 16:23:00,Bagel,Bakery,1,2.5,In-store
+A271,2026-11-22 16:23:00,Salad bowl,Food,2,10.5,In-store
+A272,2026-11-22 16:57:00,Espresso,Coffee,1,3.0,In-store
+A272,2026-11-22 16:57:00,Bagel,Bakery,2,2.5,Online
+A273,2026-11-22 17:17:00,Salad bowl,Food,1,10.5,Online
+A274,2026-11-22 17:31:00,Bagel,Bakery,1,2.5,In-store
+A274,2026-11-22 17:31:00,Orange juice,Drinks,2,4.0,In-store
+A275,2026-11-22 17:55:00,Orange juice,Drinks,2,4.0,Online
+A276,2026-11-22 18:12:00,Espresso,Coffee,2,3.0,Online
+A277,2026-11-22 18:32:00,Orange juice,Drinks,2,4.0,In-store
+A278,2026-11-22 18:52:00,Salad bowl,Food,1,10.5,In-store
+A278,2026-11-22 18:52:00,Espresso,Coffee,1,3.0,Online
+A279,2026-11-22 19:28:00,Espresso,Coffee,1,3.0,Online
+A279,2026-11-22 19:28:00,Bagel,Bakery,2,2.5,Online
+A280,2026-11-22 19:45:00,Espresso,Coffee,2,3.0,Online
+A281,2026-11-23 08:08:00,Espresso,Coffee,2,3.0,In-store
+A282,2026-11-23 08:38:00,Salad bowl,Food,2,10.5,In-store
+A283,2026-11-23 09:02:00,Orange juice,Drinks,1,4.0,Online
+A284,2026-11-23 09:25:00,Salad bowl,Food,1,10.5,Online
+A285,2026-11-23 09:53:00,Bagel,Bakery,1,2.5,In-store
+A286,2026-11-23 10:25:00,Bagel,Bakery,1,2.5,In-store
+A287,2026-11-23 11:03:00,Salad bowl,Food,1,10.5,In-store
+A287,2026-11-23 11:03:00,Bagel,Bakery,1,2.5,Online
+A287,2026-11-23 11:03:00,Espresso,Coffee,1,3.0,In-store
+A288,2026-11-23 11:15:00,Salad bowl,Food,2,10.5,Online
+A288,2026-11-23 11:15:00,Orange juice,Drinks,2,4.0,Online
+A288,2026-11-23 11:15:00,Espresso,Coffee,1,3.0,In-store
+A289,2026-11-23 11:38:00,Bagel,Bakery,2,2.5,In-store
+A289,2026-11-23 11:38:00,Orange juice,Drinks,1,4.0,Online
+A290,2026-11-23 11:49:00,Orange juice,Drinks,1,4.0,Online
+A291,2026-11-23 12:15:00,Espresso,Coffee,2,3.0,In-store
+A291,2026-11-23 12:15:00,Salad bowl,Food,2,10.5,Online
+A292,2026-11-23 12:43:00,Orange juice,Drinks,1,4.0,Online
+A293,2026-11-23 13:07:00,Espresso,Coffee,1,3.0,In-store
+A293,2026-11-23 13:07:00,Orange juice,Drinks,1,4.0,In-store
+A293,2026-11-23 13:07:00,Salad bowl,Food,1,10.5,In-store
+A294,2026-11-23 13:20:00,Orange juice,Drinks,1,4.0,In-store
+A294,2026-11-23 13:20:00,Salad bowl,Food,1,10.5,In-store
+A295,2026-11-23 13:38:00,Salad bowl,Food,1,10.5,Online
+A296,2026-11-23 13:51:00,Espresso,Coffee,1,3.0,In-store
+A296,2026-11-23 13:51:00,Orange juice,Drinks,2,4.0,In-store
+A297,2026-11-23 14:15:00,Orange juice,Drinks,1,4.0,In-store
+A297,2026-11-23 14:15:00,Espresso,Coffee,2,3.0,In-store
+A298,2026-11-23 14:42:00,Bagel,Bakery,2,2.5,Online
+A298,2026-11-23 14:42:00,Espresso,Coffee,1,3.0,In-store
+A298,2026-11-23 14:42:00,Orange juice,Drinks,2,4.0,Online
+A299,2026-11-23 15:11:00,Espresso,Coffee,2,3.0,Online
+A299,2026-11-23 15:11:00,Bagel,Bakery,2,2.5,In-store
+A299,2026-11-23 15:11:00,Salad bowl,Food,2,10.5,Online
+A300,2026-11-23 15:47:00,Orange juice,Drinks,2,4.0,In-store
+A300,2026-11-23 15:47:00,Bagel,Bakery,2,2.5,In-store
+A300,2026-11-23 15:47:00,Espresso,Coffee,2,3.0,In-store
+A301,2026-11-23 16:08:00,Bagel,Bakery,1,2.5,Online
+A302,2026-11-23 16:31:00,Espresso,Coffee,1,3.0,In-store
+A303,2026-11-23 16:54:00,Salad bowl,Food,1,10.5,In-store
+A303,2026-11-23 16:54:00,Orange juice,Drinks,1,4.0,Online
+A304,2026-11-23 17:33:00,Orange juice,Drinks,1,4.0,Online
+A304,2026-11-23 17:33:00,Salad bowl,Food,1,10.5,In-store
+A304,2026-11-23 17:33:00,Espresso,Coffee,2,3.0,In-store
+A305,2026-11-23 18:13:00,Orange juice,Drinks,1,4.0,Online
+A306,2026-11-23 18:34:00,Bagel,Bakery,2,2.5,In-store
+A306,2026-11-23 18:34:00,Espresso,Coffee,2,3.0,In-store
+A306,2026-11-23 18:34:00,Orange juice,Drinks,2,4.0,In-store
+A307,2026-11-23 19:00:00,Orange juice,Drinks,2,4.0,Online
+A308,2026-11-23 19:18:00,Espresso,Coffee,2,3.0,Online
+A309,2026-11-23 19:47:00,Bagel,Bakery,1,2.5,Online
+A309,2026-11-23 19:47:00,Orange juice,Drinks,2,4.0,Online
+A309,2026-11-23 19:47:00,Salad bowl,Food,2,10.5,Online
+A310,2026-11-24 08:23:00,Espresso,Coffee,2,3.0,In-store
+A310,2026-11-24 08:23:00,Salad bowl,Food,1,10.5,Online
+A311,2026-11-24 08:51:00,Espresso,Coffee,1,3.0,In-store
+A311,2026-11-24 08:51:00,Bagel,Bakery,2,2.5,Online
+A312,2026-11-24 09:16:00,Orange juice,Drinks,2,4.0,In-store
+A312,2026-11-24 09:16:00,Espresso,Coffee,1,3.0,In-store
+A313,2026-11-24 09:43:00,Orange juice,Drinks,2,4.0,In-store
+A314,2026-11-24 10:09:00,Salad bowl,Food,1,10.5,In-store
+A314,2026-11-24 10:09:00,Bagel,Bakery,1,2.5,Online
+A315,2026-11-24 10:29:00,Orange juice,Drinks,2,4.0,In-store
+A315,2026-11-24 10:29:00,Espresso,Coffee,2,3.0,Online
+A315,2026-11-24 10:29:00,Salad bowl,Food,1,10.5,Online
+A316,2026-11-24 11:06:00,Espresso,Coffee,2,3.0,In-store
+A317,2026-11-24 11:31:00,Bagel,Bakery,2,2.5,In-store
+A317,2026-11-24 11:31:00,Salad bowl,Food,2,10.5,Online
+A318,2026-11-24 12:03:00,Orange juice,Drinks,2,4.0,Online
+A318,2026-11-24 12:03:00,Salad bowl,Food,2,10.5,Online
+A319,2026-11-24 12:29:00,Salad bowl,Food,1,10.5,Online
+A319,2026-11-24 12:29:00,Orange juice,Drinks,2,4.0,Online
+A319,2026-11-24 12:29:00,Bagel,Bakery,2,2.5,In-store
+A320,2026-11-24 12:56:00,Bagel,Bakery,2,2.5,In-store
+A320,2026-11-24 12:56:00,Salad bowl,Food,1,10.5,Online
+A321,2026-11-24 13:16:00,Bagel,Bakery,2,2.5,In-store
+A321,2026-11-24 13:16:00,Salad bowl,Food,1,10.5,In-store
+A321,2026-11-24 13:16:00,Espresso,Coffee,2,3.0,Online
+A322,2026-11-24 13:35:00,Orange juice,Drinks,2,4.0,Online
+A322,2026-11-24 13:35:00,Salad bowl,Food,2,10.5,Online
+A322,2026-11-24 13:35:00,Bagel,Bakery,1,2.5,Online
+A323,2026-11-24 13:59:00,Espresso,Coffee,1,3.0,In-store
+A324,2026-11-24 14:22:00,Salad bowl,Food,1,10.5,In-store
+A324,2026-11-24 14:22:00,Orange juice,Drinks,2,4.0,Online
+A325,2026-11-24 14:44:00,Orange juice,Drinks,1,4.0,In-store
+A325,2026-11-24 14:44:00,Salad bowl,Food,2,10.5,Online
+A326,2026-11-24 15:05:00,Orange juice,Drinks,1,4.0,In-store
+A327,2026-11-24 15:35:00,Orange juice,Drinks,2,4.0,In-store
+A327,2026-11-24 15:35:00,Salad bowl,Food,2,10.5,In-store
+A328,2026-11-24 16:01:00,Salad bowl,Food,1,10.5,In-store
+A329,2026-11-24 16:31:00,Espresso,Coffee,2,3.0,In-store
+A329,2026-11-24 16:31:00,Bagel,Bakery,1,2.5,Online
+A329,2026-11-24 16:31:00,Salad bowl,Food,1,10.5,Online
+A330,2026-11-24 16:53:00,Espresso,Coffee,1,3.0,In-store
+A331,2026-11-24 17:08:00,Orange juice,Drinks,1,4.0,In-store
+A331,2026-11-24 17:08:00,Salad bowl,Food,2,10.5,In-store
+A332,2026-11-24 17:22:00,Espresso,Coffee,1,3.0,In-store
+A333,2026-11-24 17:34:00,Salad bowl,Food,2,10.5,Online
+A334,2026-11-24 18:09:00,Espresso,Coffee,2,3.0,In-store
+A335,2026-11-24 18:41:00,Orange juice,Drinks,2,4.0,In-store
+A336,2026-11-24 18:52:00,Espresso,Coffee,1,3.0,Online
+A336,2026-11-24 18:52:00,Orange juice,Drinks,1,4.0,Online
+A337,2026-11-24 19:21:00,Espresso,Coffee,1,3.0,Online
+A337,2026-11-24 19:21:00,Salad bowl,Food,1,10.5,Online
+A338,2026-11-24 19:32:00,Bagel,Bakery,1,2.5,In-store
+A338,2026-11-24 19:32:00,Espresso,Coffee,1,3.0,Online
+A338,2026-11-24 19:32:00,Orange juice,Drinks,1,4.0,Online
+A339,2026-11-24 19:51:00,Orange juice,Drinks,1,4.0,In-store
+A339,2026-11-24 19:51:00,Bagel,Bakery,2,2.5,In-store
+A340,2026-11-25 08:14:00,Salad bowl,Food,2,10.5,In-store
+A340,2026-11-25 08:14:00,Orange juice,Drinks,1,4.0,In-store
+A341,2026-11-25 08:29:00,Orange juice,Drinks,2,4.0,In-store
+A342,2026-11-25 08:39:00,Salad bowl,Food,2,10.5,In-store
+A342,2026-11-25 08:39:00,Orange juice,Drinks,2,4.0,Online
+A343,2026-11-25 08:59:00,Espresso,Coffee,2,3.0,Online
+A343,2026-11-25 08:59:00,Salad bowl,Food,1,10.5,Online
+A344,2026-11-25 09:15:00,Orange juice,Drinks,1,4.0,Online
+A344,2026-11-25 09:15:00,Bagel,Bakery,1,2.5,Online
+A345,2026-11-25 09:46:00,Orange juice,Drinks,1,4.0,In-store
+A346,2026-11-25 10:18:00,Espresso,Coffee,1,3.0,Online
+A347,2026-11-25 10:45:00,Salad bowl,Food,2,10.5,In-store
+A348,2026-11-25 11:00:00,Orange juice,Drinks,2,4.0,Online
+A348,2026-11-25 11:00:00,Espresso,Coffee,1,3.0,Online
+A349,2026-11-25 11:40:00,Bagel,Bakery,2,2.5,In-store
+A349,2026-11-25 11:40:00,Espresso,Coffee,2,3.0,Online
+A350,2026-11-25 12:08:00,Bagel,Bakery,1,2.5,In-store
+A350,2026-11-25 12:08:00,Salad bowl,Food,1,10.5,In-store
+A351,2026-11-25 12:35:00,Salad bowl,Food,1,10.5,Online
+A351,2026-11-25 12:35:00,Espresso,Coffee,1,3.0,Online
+A352,2026-11-25 13:07:00,Bagel,Bakery,1,2.5,Online
+A353,2026-11-25 13:23:00,Espresso,Coffee,2,3.0,In-store
+A353,2026-11-25 13:23:00,Salad bowl,Food,1,10.5,Online
+A353,2026-11-25 13:23:00,Bagel,Bakery,1,2.5,In-store
+A354,2026-11-25 13:42:00,Salad bowl,Food,2,10.5,Online
+A355,2026-11-25 14:04:00,Bagel,Bakery,1,2.5,In-store
+A355,2026-11-25 14:04:00,Salad bowl,Food,2,10.5,Online
+A356,2026-11-25 14:42:00,Espresso,Coffee,2,3.0,In-store
+A356,2026-11-25 14:42:00,Orange juice,Drinks,2,4.0,Online
+A357,2026-11-25 15:20:00,Espresso,Coffee,1,3.0,Online
+A357,2026-11-25 15:20:00,Salad bowl,Food,1,10.5,In-store
+A357,2026-11-25 15:20:00,Bagel,Bakery,2,2.5,In-store
+A358,2026-11-25 15:49:00,Salad bowl,Food,1,10.5,Online
+A359,2026-11-25 16:03:00,Espresso,Coffee,2,3.0,In-store
+A359,2026-11-25 16:03:00,Orange juice,Drinks,1,4.0,Online
+A360,2026-11-25 16:35:00,Orange juice,Drinks,1,4.0,In-store
+A360,2026-11-25 16:35:00,Bagel,Bakery,2,2.5,In-store
+A360,2026-11-25 16:35:00,Salad bowl,Food,1,10.5,In-store
+A361,2026-11-25 17:06:00,Espresso,Coffee,2,3.0,In-store
+A362,2026-11-25 17:40:00,Espresso,Coffee,2,3.0,In-store
+A362,2026-11-25 17:40:00,Bagel,Bakery,2,2.5,In-store
+A363,2026-11-25 18:01:00,Salad bowl,Food,2,10.5,In-store
+A363,2026-11-25 18:01:00,Bagel,Bakery,1,2.5,Online
+A364,2026-11-25 18:32:00,Bagel,Bakery,1,2.5,Online
+A364,2026-11-25 18:32:00,Salad bowl,Food,1,10.5,In-store
+A364,2026-11-25 18:32:00,Espresso,Coffee,1,3.0,Online
+A365,2026-11-25 18:49:00,Bagel,Bakery,2,2.5,Online
+A366,2026-11-25 19:12:00,Bagel,Bakery,2,2.5,In-store
+A367,2026-11-25 19:26:00,Salad bowl,Food,1,10.5,In-store
+A367,2026-11-25 19:26:00,Orange juice,Drinks,1,4.0,Online
+A367,2026-11-25 19:26:00,Bagel,Bakery,1,2.5,Online
+A368,2026-11-25 19:58:00,Bagel,Bakery,1,2.5,In-store
+A368,2026-11-25 19:58:00,Orange juice,Drinks,2,4.0,In-store
+A369,2026-11-26 08:25:00,Bagel,Bakery,1,2.5,Online
+A369,2026-11-26 08:25:00,Orange juice,Drinks,2,4.0,In-store
+A370,2026-11-26 08:38:00,Orange juice,Drinks,2,4.0,In-store
+A370,2026-11-26 08:38:00,Espresso,Coffee,1,3.0,In-store
+A370,2026-11-26 08:38:00,Bagel,Bakery,2,2.5,Online
+A371,2026-11-26 08:54:00,Orange juice,Drinks,2,4.0,In-store
+A372,2026-11-26 09:09:00,Salad bowl,Food,2,10.5,Online
+A372,2026-11-26 09:09:00,Bagel,Bakery,1,2.5,In-store
+A373,2026-11-26 09:20:00,Salad bowl,Food,2,10.5,In-store
+A374,2026-11-26 09:53:00,Orange juice,Drinks,1,4.0,Online
+A374,2026-11-26 09:53:00,Salad bowl,Food,2,10.5,Online
+A374,2026-11-26 09:53:00,Bagel,Bakery,1,2.5,Online
+A375,2026-11-26 10:03:00,Espresso,Coffee,2,3.0,Online
+A375,2026-11-26 10:03:00,Orange juice,Drinks,1,4.0,In-store
+A376,2026-11-26 10:17:00,Espresso,Coffee,1,3.0,Online
+A376,2026-11-26 10:17:00,Salad bowl,Food,2,10.5,In-store
+A376,2026-11-26 10:17:00,Bagel,Bakery,1,2.5,In-store
+A377,2026-11-26 10:52:00,Orange juice,Drinks,2,4.0,In-store
+A377,2026-11-26 10:52:00,Salad bowl,Food,2,10.5,Online
+A377,2026-11-26 10:52:00,Bagel,Bakery,1,2.5,Online
+A378,2026-11-26 11:06:00,Orange juice,Drinks,1,4.0,In-store
+A378,2026-11-26 11:06:00,Bagel,Bakery,1,2.5,Online
+A378,2026-11-26 11:06:00,Espresso,Coffee,1,3.0,In-store
+A379,2026-11-26 11:31:00,Salad bowl,Food,1,10.5,Online
+A379,2026-11-26 11:31:00,Orange juice,Drinks,1,4.0,In-store
+A380,2026-11-26 12:03:00,Bagel,Bakery,1,2.5,Online
+A381,2026-11-26 12:33:00,Espresso,Coffee,2,3.0,Online
+A381,2026-11-26 12:33:00,Salad bowl,Food,1,10.5,In-store
+A382,2026-11-26 13:06:00,Espresso,Coffee,2,3.0,In-store
+A382,2026-11-26 13:06:00,Salad bowl,Food,2,10.5,In-store
+A383,2026-11-26 13:37:00,Salad bowl,Food,2,10.5,In-store
+A384,2026-11-26 14:01:00,Bagel,Bakery,1,2.5,Online
+A385,2026-11-26 14:20:00,Salad bowl,Food,2,10.5,In-store
+A386,2026-11-26 14:45:00,Orange juice,Drinks,2,4.0,Online
+A387,2026-11-26 15:12:00,Bagel,Bakery,1,2.5,Online
+A387,2026-11-26 15:12:00,Salad bowl,Food,2,10.5,Online
+A387,2026-11-26 15:12:00,Espresso,Coffee,2,3.0,Online
+A388,2026-11-26 15:43:00,Bagel,Bakery,1,2.5,In-store
+A388,2026-11-26 15:43:00,Salad bowl,Food,1,10.5,Online
+A388,2026-11-26 15:43:00,Orange juice,Drinks,1,4.0,In-store
+A389,2026-11-26 16:14:00,Orange juice,Drinks,2,4.0,In-store
+A389,2026-11-26 16:14:00,Salad bowl,Food,2,10.5,Online
+A389,2026-11-26 16:14:00,Bagel,Bakery,2,2.5,In-store
+A390,2026-11-26 16:31:00,Bagel,Bakery,1,2.5,In-store
+A391,2026-11-26 17:08:00,Espresso,Coffee,2,3.0,Online
+A391,2026-11-26 17:08:00,Salad bowl,Food,1,10.5,Online
+A392,2026-11-26 17:25:00,Espresso,Coffee,2,3.0,In-store
+A392,2026-11-26 17:25:00,Orange juice,Drinks,2,4.0,In-store
+A392,2026-11-26 17:25:00,Salad bowl,Food,1,10.5,In-store
+A393,2026-11-26 17:49:00,Salad bowl,Food,1,10.5,Online
+A393,2026-11-26 17:49:00,Orange juice,Drinks,1,4.0,In-store
+A393,2026-11-26 17:49:00,Espresso,Coffee,2,3.0,In-store
+A394,2026-11-26 18:11:00,Espresso,Coffee,2,3.0,In-store
+A395,2026-11-26 18:21:00,Bagel,Bakery,1,2.5,In-store
+A395,2026-11-26 18:21:00,Salad bowl,Food,2,10.5,In-store
+A395,2026-11-26 18:21:00,Orange juice,Drinks,1,4.0,In-store
+A396,2026-11-26 19:00:00,Orange juice,Drinks,2,4.0,In-store
+A396,2026-11-26 19:00:00,Espresso,Coffee,2,3.0,In-store
+A396,2026-11-26 19:00:00,Bagel,Bakery,1,2.5,Online
+A397,2026-11-26 19:26:00,Orange juice,Drinks,1,4.0,Online
+A397,2026-11-26 19:26:00,Salad bowl,Food,1,10.5,Online
+A397,2026-11-26 19:26:00,Bagel,Bakery,2,2.5,In-store
+A398,2026-11-26 19:37:00,Bagel,Bakery,1,2.5,Online
+A398,2026-11-26 19:37:00,Salad bowl,Food,1,10.5,Online
+A398,2026-11-26 19:37:00,Orange juice,Drinks,1,4.0,In-store
+A399,2026-11-27 08:02:00,Espresso,Coffee,2,3.0,In-store
+A400,2026-11-27 08:16:00,Orange juice,Drinks,1,4.0,Online
+A400,2026-11-27 08:16:00,Salad bowl,Food,2,10.5,Online
+A400,2026-11-27 08:16:00,Bagel,Bakery,1,2.5,In-store
+A401,2026-11-27 08:36:00,Salad bowl,Food,2,10.5,In-store
+A402,2026-11-27 09:11:00,Espresso,Coffee,1,3.0,Online
+A403,2026-11-27 09:47:00,Bagel,Bakery,2,2.5,Online
+A403,2026-11-27 09:47:00,Orange juice,Drinks,1,4.0,In-store
+A404,2026-11-27 10:08:00,Bagel,Bakery,1,2.5,In-store
+A404,2026-11-27 10:08:00,Salad bowl,Food,1,10.5,In-store
+A405,2026-11-27 10:44:00,Salad bowl,Food,2,10.5,Online
+A405,2026-11-27 10:44:00,Bagel,Bakery,2,2.5,Online
+A406,2026-11-27 10:54:00,Salad bowl,Food,1,10.5,In-store
+A406,2026-11-27 10:54:00,Bagel,Bakery,1,2.5,Online
+A407,2026-11-27 11:32:00,Espresso,Coffee,1,3.0,Online
+A407,2026-11-27 11:32:00,Orange juice,Drinks,2,4.0,Online
+A407,2026-11-27 11:32:00,Salad bowl,Food,1,10.5,Online
+A408,2026-11-27 11:53:00,Bagel,Bakery,1,2.5,In-store
+A408,2026-11-27 11:53:00,Orange juice,Drinks,2,4.0,In-store
+A408,2026-11-27 11:53:00,Espresso,Coffee,2,3.0,Online
+A409,2026-11-27 12:28:00,Bagel,Bakery,1,2.5,Online
+A410,2026-11-27 13:08:00,Orange juice,Drinks,1,4.0,Online
+A410,2026-11-27 13:08:00,Salad bowl,Food,2,10.5,Online
+A411,2026-11-27 13:19:00,Orange juice,Drinks,2,4.0,Online
+A411,2026-11-27 13:19:00,Salad bowl,Food,1,10.5,In-store
+A411,2026-11-27 13:19:00,Bagel,Bakery,2,2.5,In-store
+A412,2026-11-27 13:33:00,Espresso,Coffee,2,3.0,Online
+A413,2026-11-27 13:57:00,Orange juice,Drinks,1,4.0,In-store
+A413,2026-11-27 13:57:00,Espresso,Coffee,2,3.0,Online
+A414,2026-11-27 14:15:00,Orange juice,Drinks,1,4.0,In-store
+A414,2026-11-27 14:15:00,Espresso,Coffee,2,3.0,Online
+A414,2026-11-27 14:15:00,Salad bowl,Food,2,10.5,Online
+A415,2026-11-27 14:49:00,Salad bowl,Food,2,10.5,Online
+A415,2026-11-27 14:49:00,Orange juice,Drinks,1,4.0,Online
+A415,2026-11-27 14:49:00,Espresso,Coffee,2,3.0,In-store
+A416,2026-11-27 15:23:00,Orange juice,Drinks,1,4.0,In-store
+A417,2026-11-27 15:39:00,Salad bowl,Food,2,10.5,In-store
+A418,2026-11-27 16:17:00,Orange juice,Drinks,1,4.0,In-store
+A418,2026-11-27 16:17:00,Salad bowl,Food,1,10.5,In-store
+A418,2026-11-27 16:17:00,Espresso,Coffee,1,3.0,In-store
+A419,2026-11-27 16:29:00,Orange juice,Drinks,1,4.0,In-store
+A419,2026-11-27 16:29:00,Salad bowl,Food,2,10.5,In-store
+A419,2026-11-27 16:29:00,Espresso,Coffee,2,3.0,In-store
+A420,2026-11-27 16:45:00,Orange juice,Drinks,1,4.0,Online
+A420,2026-11-27 16:45:00,Salad bowl,Food,2,10.5,Online
+A421,2026-11-27 17:00:00,Salad bowl,Food,1,10.5,In-store
+A422,2026-11-27 17:30:00,Orange juice,Drinks,2,4.0,Online
+A422,2026-11-27 17:30:00,Bagel,Bakery,1,2.5,In-store
+A422,2026-11-27 17:30:00,Salad bowl,Food,2,10.5,Online
+A423,2026-11-27 17:41:00,Orange juice,Drinks,1,4.0,In-store
+A423,2026-11-27 17:41:00,Espresso,Coffee,1,3.0,In-store
+A424,2026-11-27 17:55:00,Espresso,Coffee,2,3.0,Online
+A424,2026-11-27 17:55:00,Bagel,Bakery,1,2.5,Online
+A424,2026-11-27 17:55:00,Orange juice,Drinks,1,4.0,Online
+A425,2026-11-27 18:31:00,Salad bowl,Food,2,10.5,Online
+A425,2026-11-27 18:31:00,Espresso,Coffee,2,3.0,Online
+A425,2026-11-27 18:31:00,Bagel,Bakery,1,2.5,Online
+A426,2026-11-27 18:41:00,Salad bowl,Food,1,10.5,In-store
+A426,2026-11-27 18:41:00,Espresso,Coffee,2,3.0,In-store
+A426,2026-11-27 18:41:00,Bagel,Bakery,1,2.5,In-store
+A427,2026-11-27 18:54:00,Bagel,Bakery,1,2.5,Online
+A428,2026-11-27 19:34:00,Orange juice,Drinks,1,4.0,In-store
+A428,2026-11-27 19:34:00,Salad bowl,Food,1,10.5,Online
+A428,2026-11-27 19:34:00,Espresso,Coffee,1,3.0,Online
+A429,2026-11-28 08:11:00,Bagel,Bakery,2,2.5,Online
+A429,2026-11-28 08:11:00,Orange juice,Drinks,2,4.0,In-store
+A430,2026-11-28 08:31:00,Espresso,Coffee,1,3.0,In-store
+A431,2026-11-28 09:06:00,Salad bowl,Food,1,10.5,In-store
+A431,2026-11-28 09:06:00,Orange juice,Drinks,2,4.0,Online
+A431,2026-11-28 09:06:00,Bagel,Bakery,2,2.5,In-store
+A432,2026-11-28 09:16:00,Espresso,Coffee,2,3.0,In-store
+A432,2026-11-28 09:16:00,Bagel,Bakery,1,2.5,Online
+A433,2026-11-28 09:32:00,Salad bowl,Food,2,10.5,Online
+A433,2026-11-28 09:32:00,Orange juice,Drinks,2,4.0,In-store
+A434,2026-11-28 10:00:00,Salad bowl,Food,2,10.5,In-store
+A435,2026-11-28 10:36:00,Orange juice,Drinks,2,4.0,In-store
+A435,2026-11-28 10:36:00,Espresso,Coffee,2,3.0,In-store
+A436,2026-11-28 10:51:00,Salad bowl,Food,1,10.5,In-store
+A436,2026-11-28 10:51:00,Espresso,Coffee,2,3.0,In-store
+A437,2026-11-28 11:25:00,Bagel,Bakery,1,2.5,Online
+A437,2026-11-28 11:25:00,Salad bowl,Food,1,10.5,In-store
+A438,2026-11-28 11:39:00,Bagel,Bakery,2,2.5,In-store
+A439,2026-11-28 12:05:00,Orange juice,Drinks,2,4.0,Online
+A439,2026-11-28 12:05:00,Espresso,Coffee,1,3.0,Online
+A439,2026-11-28 12:05:00,Salad bowl,Food,2,10.5,Online
+A440,2026-11-28 12:43:00,Espresso,Coffee,1,3.0,In-store
+A440,2026-11-28 12:43:00,Orange juice,Drinks,1,4.0,In-store
+A441,2026-11-28 12:57:00,Bagel,Bakery,1,2.5,In-store
+A441,2026-11-28 12:57:00,Orange juice,Drinks,1,4.0,Online
+A441,2026-11-28 12:57:00,Salad bowl,Food,1,10.5,In-store
+A442,2026-11-28 13:10:00,Bagel,Bakery,2,2.5,In-store
+A442,2026-11-28 13:10:00,Orange juice,Drinks,1,4.0,In-store
+A443,2026-11-28 13:41:00,Bagel,Bakery,2,2.5,Online
+A443,2026-11-28 13:41:00,Orange juice,Drinks,1,4.0,Online
+A443,2026-11-28 13:41:00,Espresso,Coffee,1,3.0,In-store
+A444,2026-11-28 14:14:00,Orange juice,Drinks,1,4.0,In-store
+A445,2026-11-28 14:32:00,Espresso,Coffee,1,3.0,In-store
+A445,2026-11-28 14:32:00,Salad bowl,Food,2,10.5,Online
+A446,2026-11-28 14:50:00,Orange juice,Drinks,1,4.0,Online
+A447,2026-11-28 15:17:00,Orange juice,Drinks,2,4.0,Online
+A447,2026-11-28 15:17:00,Salad bowl,Food,2,10.5,Online
+A448,2026-11-28 15:37:00,Salad bowl,Food,2,10.5,Online
+A448,2026-11-28 15:37:00,Bagel,Bakery,2,2.5,In-store
+A448,2026-11-28 15:37:00,Espresso,Coffee,1,3.0,In-store
+A449,2026-11-28 16:06:00,Orange juice,Drinks,1,4.0,In-store
+A449,2026-11-28 16:06:00,Salad bowl,Food,1,10.5,In-store
+A449,2026-11-28 16:06:00,Bagel,Bakery,1,2.5,In-store
+A450,2026-11-28 16:28:00,Orange juice,Drinks,2,4.0,Online
+A450,2026-11-28 16:28:00,Salad bowl,Food,1,10.5,Online
+A450,2026-11-28 16:28:00,Bagel,Bakery,2,2.5,Online
+A451,2026-11-28 16:56:00,Salad bowl,Food,2,10.5,In-store
+A451,2026-11-28 16:56:00,Espresso,Coffee,2,3.0,Online
+A451,2026-11-28 16:56:00,Bagel,Bakery,2,2.5,In-store
+A452,2026-11-28 17:26:00,Bagel,Bakery,2,2.5,Online
+A452,2026-11-28 17:26:00,Orange juice,Drinks,2,4.0,Online
+A452,2026-11-28 17:26:00,Salad bowl,Food,1,10.5,In-store
+A453,2026-11-28 17:38:00,Orange juice,Drinks,1,4.0,Online
+A453,2026-11-28 17:38:00,Salad bowl,Food,1,10.5,In-store
+A453,2026-11-28 17:38:00,Espresso,Coffee,1,3.0,Online
+A454,2026-11-28 17:53:00,Espresso,Coffee,2,3.0,Online
+A454,2026-11-28 17:53:00,Bagel,Bakery,1,2.5,Online
+A454,2026-11-28 17:53:00,Orange juice,Drinks,1,4.0,Online
+A455,2026-11-28 18:15:00,Orange juice,Drinks,2,4.0,Online
+A456,2026-11-28 18:39:00,Espresso,Coffee,2,3.0,Online
+A456,2026-11-28 18:39:00,Bagel,Bakery,1,2.5,Online
+A456,2026-11-28 18:39:00,Orange juice,Drinks,2,4.0,In-store
+A457,2026-11-28 19:13:00,Bagel,Bakery,2,2.5,Online
+A457,2026-11-28 19:13:00,Espresso,Coffee,1,3.0,Online
+A457,2026-11-28 19:13:00,Orange juice,Drinks,2,4.0,Online
+A458,2026-11-28 19:31:00,Bagel,Bakery,1,2.5,Online
+A459,2026-11-28 19:42:00,Bagel,Bakery,2,2.5,Online
+A459,2026-11-28 19:42:00,Salad bowl,Food,1,10.5,Online
+A459,2026-11-28 19:42:00,Orange juice,Drinks,2,4.0,In-store
+A460,2026-11-29 08:08:00,Salad bowl,Food,1,10.5,Online
+A460,2026-11-29 08:08:00,Espresso,Coffee,2,3.0,Online
+A460,2026-11-29 08:08:00,Orange juice,Drinks,1,4.0,Online
+A461,2026-11-29 08:30:00,Espresso,Coffee,2,3.0,Online
+A461,2026-11-29 08:30:00,Orange juice,Drinks,2,4.0,Online
+A462,2026-11-29 08:51:00,Salad bowl,Food,1,10.5,In-store
+A463,2026-11-29 09:28:00,Orange juice,Drinks,2,4.0,In-store
+A463,2026-11-29 09:28:00,Espresso,Coffee,1,3.0,Online
+A463,2026-11-29 09:28:00,Salad bowl,Food,2,10.5,Online
+A464,2026-11-29 09:54:00,Salad bowl,Food,1,10.5,In-store
+A464,2026-11-29 09:54:00,Orange juice,Drinks,2,4.0,Online
+A465,2026-11-29 10:26:00,Salad bowl,Food,1,10.5,In-store
+A465,2026-11-29 10:26:00,Bagel,Bakery,2,2.5,Online
+A466,2026-11-29 10:51:00,Espresso,Coffee,1,3.0,In-store
+A467,2026-11-29 11:13:00,Espresso,Coffee,2,3.0,Online
+A467,2026-11-29 11:13:00,Orange juice,Drinks,2,4.0,In-store
+A467,2026-11-29 11:13:00,Bagel,Bakery,1,2.5,In-store
+A468,2026-11-29 11:50:00,Espresso,Coffee,1,3.0,Online
+A469,2026-11-29 12:02:00,Salad bowl,Food,1,10.5,In-store
+A470,2026-11-29 12:34:00,Salad bowl,Food,2,10.5,In-store
+A470,2026-11-29 12:34:00,Espresso,Coffee,2,3.0,In-store
+A471,2026-11-29 13:11:00,Bagel,Bakery,1,2.5,In-store
+A471,2026-11-29 13:11:00,Salad bowl,Food,1,10.5,Online
+A471,2026-11-29 13:11:00,Orange juice,Drinks,2,4.0,In-store
+A472,2026-11-29 13:31:00,Orange juice,Drinks,2,4.0,Online
+A472,2026-11-29 13:31:00,Salad bowl,Food,2,10.5,In-store
+A473,2026-11-29 13:50:00,Bagel,Bakery,2,2.5,Online
+A473,2026-11-29 13:50:00,Salad bowl,Food,2,10.5,In-store
+A474,2026-11-29 14:04:00,Bagel,Bakery,2,2.5,Online
+A475,2026-11-29 14:35:00,Bagel,Bakery,2,2.5,In-store
+A475,2026-11-29 14:35:00,Salad bowl,Food,2,10.5,In-store
+A476,2026-11-29 15:08:00,Espresso,Coffee,1,3.0,Online
+A476,2026-11-29 15:08:00,Orange juice,Drinks,2,4.0,In-store
+A477,2026-11-29 15:26:00,Salad bowl,Food,2,10.5,In-store
+A478,2026-11-29 15:58:00,Salad bowl,Food,2,10.5,Online
+A479,2026-11-29 16:14:00,Espresso,Coffee,1,3.0,Online
+A480,2026-11-29 16:51:00,Espresso,Coffee,1,3.0,Online
+A480,2026-11-29 16:51:00,Salad bowl,Food,1,10.5,In-store
+A480,2026-11-29 16:51:00,Orange juice,Drinks,1,4.0,Online
+A481,2026-11-29 17:08:00,Orange juice,Drinks,1,4.0,In-store
+A481,2026-11-29 17:08:00,Espresso,Coffee,1,3.0,Online
+A481,2026-11-29 17:08:00,Salad bowl,Food,1,10.5,In-store
+A482,2026-11-29 17:43:00,Espresso,Coffee,2,3.0,In-store
+A483,2026-11-29 18:14:00,Salad bowl,Food,2,10.5,In-store
+A483,2026-11-29 18:14:00,Orange juice,Drinks,1,4.0,In-store
+A484,2026-11-29 18:25:00,Salad bowl,Food,2,10.5,In-store
+A485,2026-11-29 19:02:00,Orange juice,Drinks,2,4.0,Online
+A485,2026-11-29 19:02:00,Salad bowl,Food,2,10.5,In-store
+A485,2026-11-29 19:02:00,Espresso,Coffee,1,3.0,In-store
+A486,2026-11-29 19:24:00,Orange juice,Drinks,2,4.0,In-store
+A487,2026-11-29 19:54:00,Bagel,Bakery,1,2.5,In-store
+A487,2026-11-29 19:54:00,Orange juice,Drinks,2,4.0,In-store
+A488,2026-11-30 08:27:00,Salad bowl,Food,2,10.5,Online
+A489,2026-11-30 08:40:00,Orange juice,Drinks,1,4.0,In-store
+A490,2026-11-30 09:10:00,Espresso,Coffee,2,3.0,In-store
+A490,2026-11-30 09:10:00,Bagel,Bakery,2,2.5,In-store
+A490,2026-11-30 09:10:00,Orange juice,Drinks,1,4.0,Online
+A491,2026-11-30 09:28:00,Espresso,Coffee,1,3.0,Online
+A491,2026-11-30 09:28:00,Salad bowl,Food,2,10.5,In-store
+A492,2026-11-30 09:56:00,Espresso,Coffee,1,3.0,In-store
+A492,2026-11-30 09:56:00,Orange juice,Drinks,2,4.0,In-store
+A493,2026-11-30 10:36:00,Orange juice,Drinks,1,4.0,In-store
+A494,2026-11-30 10:56:00,Salad bowl,Food,1,10.5,Online
+A494,2026-11-30 10:56:00,Bagel,Bakery,2,2.5,In-store
+A495,2026-11-30 11:09:00,Espresso,Coffee,2,3.0,In-store
+A495,2026-11-30 11:09:00,Orange juice,Drinks,1,4.0,In-store
+A496,2026-11-30 11:38:00,Salad bowl,Food,1,10.5,In-store
+A496,2026-11-30 11:38:00,Espresso,Coffee,1,3.0,Online
+A497,2026-11-30 12:08:00,Bagel,Bakery,1,2.5,Online
+A497,2026-11-30 12:08:00,Salad bowl,Food,1,10.5,Online
+A497,2026-11-30 12:08:00,Orange juice,Drinks,1,4.0,In-store
+A498,2026-11-30 12:28:00,Salad bowl,Food,2,10.5,In-store
+A499,2026-11-30 12:46:00,Espresso,Coffee,1,3.0,In-store
+A500,2026-11-30 13:00:00,Orange juice,Drinks,1,4.0,Online
+A500,2026-11-30 13:00:00,Salad bowl,Food,2,10.5,In-store
+A501,2026-11-30 13:15:00,Espresso,Coffee,2,3.0,In-store
+A501,2026-11-30 13:15:00,Orange juice,Drinks,2,4.0,Online
+A501,2026-11-30 13:15:00,Bagel,Bakery,1,2.5,In-store
+A502,2026-11-30 13:54:00,Bagel,Bakery,1,2.5,In-store
+A503,2026-11-30 14:07:00,Salad bowl,Food,1,10.5,In-store
+A504,2026-11-30 14:19:00,Bagel,Bakery,2,2.5,In-store
+A505,2026-11-30 14:42:00,Espresso,Coffee,1,3.0,In-store
+A505,2026-11-30 14:42:00,Bagel,Bakery,1,2.5,In-store
+A506,2026-11-30 14:59:00,Espresso,Coffee,2,3.0,In-store
+A506,2026-11-30 14:59:00,Salad bowl,Food,1,10.5,In-store
+A506,2026-11-30 14:59:00,Orange juice,Drinks,1,4.0,Online
+A507,2026-11-30 15:19:00,Salad bowl,Food,1,10.5,In-store
+A508,2026-11-30 15:39:00,Salad bowl,Food,1,10.5,In-store
+A508,2026-11-30 15:39:00,Espresso,Coffee,1,3.0,In-store
+A509,2026-11-30 15:53:00,Bagel,Bakery,1,2.5,In-store
+A509,2026-11-30 15:53:00,Espresso,Coffee,2,3.0,In-store
+A510,2026-11-30 16:03:00,Espresso,Coffee,2,3.0,In-store
+A510,2026-11-30 16:03:00,Bagel,Bakery,1,2.5,In-store
+A511,2026-11-30 16:40:00,Espresso,Coffee,1,3.0,Online
+A511,2026-11-30 16:40:00,Bagel,Bakery,1,2.5,Online
+A511,2026-11-30 16:40:00,Orange juice,Drinks,2,4.0,In-store
+A512,2026-11-30 16:58:00,Orange juice,Drinks,1,4.0,Online
+A512,2026-11-30 16:58:00,Espresso,Coffee,2,3.0,Online
+A512,2026-11-30 16:58:00,Bagel,Bakery,1,2.5,In-store
+A513,2026-11-30 17:38:00,Bagel,Bakery,1,2.5,Online
+A513,2026-11-30 17:38:00,Espresso,Coffee,1,3.0,Online
+A514,2026-11-30 18:06:00,Espresso,Coffee,2,3.0,Online
+A514,2026-11-30 18:06:00,Bagel,Bakery,2,2.5,In-store
+A514,2026-11-30 18:06:00,Orange juice,Drinks,1,4.0,Online
+A515,2026-11-30 18:37:00,Salad bowl,Food,2,10.5,Online
+A515,2026-11-30 18:37:00,Bagel,Bakery,1,2.5,In-store
+A515,2026-11-30 18:37:00,Espresso,Coffee,2,3.0,Online
+A516,2026-11-30 19:00:00,Orange juice,Drinks,2,4.0,In-store
+A516,2026-11-30 19:00:00,Bagel,Bakery,1,2.5,Online
+A516,2026-11-30 19:00:00,Espresso,Coffee,2,3.0,Online
+A517,2026-11-30 19:29:00,Orange juice,Drinks,2,4.0,In-store
+A518,2026-11-30 19:47:00,Salad bowl,Food,2,10.5,In-store
+A519,2026-12-01 08:00:00,Espresso,Coffee,2,3.0,In-store
+A520,2026-12-01 08:22:00,Orange juice,Drinks,2,4.0,In-store
+A520,2026-12-01 08:22:00,Espresso,Coffee,1,3.0,Online
+A521,2026-12-01 09:00:00,Salad bowl,Food,2,10.5,In-store
+A521,2026-12-01 09:00:00,Bagel,Bakery,1,2.5,Online
+A521,2026-12-01 09:00:00,Orange juice,Drinks,1,4.0,In-store
+A522,2026-12-01 09:37:00,Espresso,Coffee,1,3.0,Online
+A523,2026-12-01 10:05:00,Orange juice,Drinks,1,4.0,Online
+A523,2026-12-01 10:05:00,Salad bowl,Food,1,10.5,Online
+A523,2026-12-01 10:05:00,Bagel,Bakery,2,2.5,In-store
+A524,2026-12-01 10:31:00,Orange juice,Drinks,2,4.0,Online
+A524,2026-12-01 10:31:00,Bagel,Bakery,2,2.5,Online
+A524,2026-12-01 10:31:00,Salad bowl,Food,1,10.5,Online
+A525,2026-12-01 10:56:00,Espresso,Coffee,1,3.0,Online
+A525,2026-12-01 10:56:00,Salad bowl,Food,2,10.5,Online
+A526,2026-12-01 11:30:00,Bagel,Bakery,1,2.5,Online
+A526,2026-12-01 11:30:00,Orange juice,Drinks,2,4.0,In-store
+A526,2026-12-01 11:30:00,Salad bowl,Food,1,10.5,Online
+A527,2026-12-01 11:44:00,Espresso,Coffee,2,3.0,In-store
+A528,2026-12-01 12:17:00,Orange juice,Drinks,2,4.0,In-store
+A528,2026-12-01 12:17:00,Salad bowl,Food,2,10.5,Online
+A528,2026-12-01 12:17:00,Espresso,Coffee,1,3.0,Online
+A529,2026-12-01 12:42:00,Orange juice,Drinks,2,4.0,In-store
+A529,2026-12-01 12:42:00,Salad bowl,Food,2,10.5,In-store
+A529,2026-12-01 12:42:00,Bagel,Bakery,2,2.5,In-store
+A530,2026-12-01 12:58:00,Espresso,Coffee,1,3.0,Online
+A530,2026-12-01 12:58:00,Salad bowl,Food,1,10.5,Online
+A530,2026-12-01 12:58:00,Bagel,Bakery,2,2.5,Online
+A531,2026-12-01 13:38:00,Bagel,Bakery,2,2.5,In-store
+A531,2026-12-01 13:38:00,Salad bowl,Food,2,10.5,Online
+A531,2026-12-01 13:38:00,Orange juice,Drinks,2,4.0,In-store
+A532,2026-12-01 14:09:00,Orange juice,Drinks,2,4.0,Online
+A532,2026-12-01 14:09:00,Bagel,Bakery,2,2.5,Online
+A533,2026-12-01 14:22:00,Salad bowl,Food,2,10.5,In-store
+A534,2026-12-01 14:56:00,Espresso,Coffee,2,3.0,Online
+A534,2026-12-01 14:56:00,Salad bowl,Food,2,10.5,In-store
+A535,2026-12-01 15:14:00,Orange juice,Drinks,2,4.0,Online
+A535,2026-12-01 15:14:00,Salad bowl,Food,1,10.5,Online
+A536,2026-12-01 15:38:00,Espresso,Coffee,2,3.0,Online
+A537,2026-12-01 16:07:00,Orange juice,Drinks,1,4.0,In-store
+A537,2026-12-01 16:07:00,Espresso,Coffee,2,3.0,In-store
+A538,2026-12-01 16:46:00,Bagel,Bakery,1,2.5,In-store
+A538,2026-12-01 16:46:00,Orange juice,Drinks,2,4.0,Online
+A539,2026-12-01 17:22:00,Orange juice,Drinks,2,4.0,Online
+A539,2026-12-01 17:22:00,Bagel,Bakery,2,2.5,In-store
+A539,2026-12-01 17:22:00,Salad bowl,Food,1,10.5,Online
+A540,2026-12-01 17:53:00,Bagel,Bakery,2,2.5,In-store
+A540,2026-12-01 17:53:00,Espresso,Coffee,2,3.0,In-store
+A541,2026-12-01 18:19:00,Bagel,Bakery,2,2.5,Online
+A542,2026-12-01 18:35:00,Orange juice,Drinks,1,4.0,In-store
+A542,2026-12-01 18:35:00,Salad bowl,Food,1,10.5,In-store
+A542,2026-12-01 18:35:00,Espresso,Coffee,2,3.0,In-store
+A543,2026-12-01 19:08:00,Salad bowl,Food,2,10.5,Online
+A543,2026-12-01 19:08:00,Bagel,Bakery,1,2.5,Online
+A543,2026-12-01 19:08:00,Espresso,Coffee,1,3.0,In-store
+A544,2026-12-01 19:27:00,Orange juice,Drinks,1,4.0,Online
+A545,2026-12-01 19:37:00,Espresso,Coffee,1,3.0,In-store
+A545,2026-12-01 19:37:00,Salad bowl,Food,2,10.5,In-store
+A545,2026-12-01 19:37:00,Bagel,Bakery,2,2.5,Online
+A546,2026-12-02 08:03:00,Salad bowl,Food,1,10.5,In-store
+A547,2026-12-02 08:30:00,Espresso,Coffee,1,3.0,Online
+A547,2026-12-02 08:30:00,Bagel,Bakery,2,2.5,Online
+A548,2026-12-02 08:56:00,Bagel,Bakery,2,2.5,In-store
+A548,2026-12-02 08:56:00,Espresso,Coffee,1,3.0,In-store
+A548,2026-12-02 08:56:00,Orange juice,Drinks,1,4.0,Online
+A549,2026-12-02 09:19:00,Espresso,Coffee,2,3.0,In-store
+A549,2026-12-02 09:19:00,Orange juice,Drinks,1,4.0,Online
+A550,2026-12-02 09:41:00,Salad bowl,Food,2,10.5,Online
+A550,2026-12-02 09:41:00,Espresso,Coffee,2,3.0,In-store
+A550,2026-12-02 09:41:00,Orange juice,Drinks,2,4.0,In-store
+A551,2026-12-02 10:04:00,Salad bowl,Food,2,10.5,In-store
+A551,2026-12-02 10:04:00,Espresso,Coffee,1,3.0,Online
+A552,2026-12-02 10:19:00,Bagel,Bakery,1,2.5,Online
+A552,2026-12-02 10:19:00,Espresso,Coffee,1,3.0,In-store
+A553,2026-12-02 10:53:00,Bagel,Bakery,2,2.5,In-store
+A553,2026-12-02 10:53:00,Orange juice,Drinks,1,4.0,In-store
+A554,2026-12-02 11:14:00,Salad bowl,Food,1,10.5,Online
+A555,2026-12-02 11:41:00,Bagel,Bakery,2,2.5,Online
+A555,2026-12-02 11:41:00,Orange juice,Drinks,2,4.0,In-store
+A556,2026-12-02 11:52:00,Bagel,Bakery,2,2.5,In-store
+A556,2026-12-02 11:52:00,Orange juice,Drinks,2,4.0,In-store
+A556,2026-12-02 11:52:00,Salad bowl,Food,2,10.5,In-store
+A557,2026-12-02 12:29:00,Orange juice,Drinks,2,4.0,Online
+A558,2026-12-02 12:41:00,Orange juice,Drinks,1,4.0,In-store
+A558,2026-12-02 12:41:00,Bagel,Bakery,2,2.5,Online
+A559,2026-12-02 12:57:00,Orange juice,Drinks,1,4.0,In-store
+A559,2026-12-02 12:57:00,Salad bowl,Food,2,10.5,Online
+A560,2026-12-02 13:31:00,Salad bowl,Food,1,10.5,In-store
+A560,2026-12-02 13:31:00,Espresso,Coffee,1,3.0,In-store
+A560,2026-12-02 13:31:00,Bagel,Bakery,1,2.5,Online
+A561,2026-12-02 13:41:00,Espresso,Coffee,2,3.0,In-store
+A562,2026-12-02 13:57:00,Espresso,Coffee,2,3.0,Online
+A562,2026-12-02 13:57:00,Bagel,Bakery,1,2.5,In-store
+A562,2026-12-02 13:57:00,Orange juice,Drinks,1,4.0,In-store
+A563,2026-12-02 14:35:00,Salad bowl,Food,1,10.5,In-store
+A563,2026-12-02 14:35:00,Espresso,Coffee,1,3.0,Online
+A564,2026-12-02 14:59:00,Salad bowl,Food,2,10.5,In-store
+A564,2026-12-02 14:59:00,Espresso,Coffee,2,3.0,In-store
+A564,2026-12-02 14:59:00,Orange juice,Drinks,2,4.0,Online
+A565,2026-12-02 15:28:00,Espresso,Coffee,2,3.0,Online
+A566,2026-12-02 15:40:00,Bagel,Bakery,2,2.5,In-store
+A566,2026-12-02 15:40:00,Espresso,Coffee,1,3.0,In-store
+A566,2026-12-02 15:40:00,Orange juice,Drinks,1,4.0,In-store
+A567,2026-12-02 16:15:00,Espresso,Coffee,2,3.0,In-store
+A568,2026-12-02 16:37:00,Bagel,Bakery,1,2.5,Online
+A569,2026-12-02 16:55:00,Bagel,Bakery,2,2.5,In-store
+A570,2026-12-02 17:20:00,Espresso,Coffee,1,3.0,In-store
+A571,2026-12-02 17:55:00,Bagel,Bakery,1,2.5,Online
+A571,2026-12-02 17:55:00,Orange juice,Drinks,1,4.0,In-store
+A571,2026-12-02 17:55:00,Salad bowl,Food,1,10.5,In-store
+A572,2026-12-02 18:21:00,Espresso,Coffee,2,3.0,Online
+A572,2026-12-02 18:21:00,Orange juice,Drinks,2,4.0,In-store
+A572,2026-12-02 18:21:00,Salad bowl,Food,1,10.5,In-store
+A573,2026-12-02 18:36:00,Salad bowl,Food,1,10.5,Online
+A573,2026-12-02 18:36:00,Espresso,Coffee,1,3.0,In-store
+A573,2026-12-02 18:36:00,Orange juice,Drinks,2,4.0,In-store
+A574,2026-12-02 18:48:00,Bagel,Bakery,2,2.5,Online
+A574,2026-12-02 18:48:00,Espresso,Coffee,2,3.0,Online
+A574,2026-12-02 18:48:00,Orange juice,Drinks,2,4.0,In-store
+A575,2026-12-02 19:13:00,Orange juice,Drinks,1,4.0,In-store
+A575,2026-12-02 19:13:00,Espresso,Coffee,1,3.0,In-store
+A575,2026-12-02 19:13:00,Salad bowl,Food,1,10.5,Online
+A576,2026-12-02 19:37:00,Bagel,Bakery,1,2.5,In-store
+A576,2026-12-02 19:37:00,Orange juice,Drinks,1,4.0,In-store
+A577,2026-12-03 08:08:00,Bagel,Bakery,1,2.5,Online
+A577,2026-12-03 08:08:00,Salad bowl,Food,2,10.5,Online
+A577,2026-12-03 08:08:00,Espresso,Coffee,1,3.0,Online
+A578,2026-12-03 08:43:00,Orange juice,Drinks,2,4.0,Online
+A578,2026-12-03 08:43:00,Espresso,Coffee,1,3.0,In-store
+A579,2026-12-03 09:07:00,Salad bowl,Food,2,10.5,Online
+A580,2026-12-03 09:42:00,Espresso,Coffee,2,3.0,In-store
+A581,2026-12-03 10:02:00,Orange juice,Drinks,2,4.0,In-store
+A582,2026-12-03 10:36:00,Orange juice,Drinks,1,4.0,In-store
+A583,2026-12-03 10:49:00,Orange juice,Drinks,2,4.0,Online
+A584,2026-12-03 11:10:00,Espresso,Coffee,2,3.0,In-store
+A585,2026-12-03 11:26:00,Espresso,Coffee,2,3.0,In-store
+A585,2026-12-03 11:26:00,Orange juice,Drinks,1,4.0,In-store
+A585,2026-12-03 11:26:00,Salad bowl,Food,2,10.5,In-store
+A586,2026-12-03 11:58:00,Salad bowl,Food,1,10.5,In-store
+A586,2026-12-03 11:58:00,Orange juice,Drinks,2,4.0,In-store
+A587,2026-12-03 12:30:00,Orange juice,Drinks,2,4.0,Online
+A587,2026-12-03 12:30:00,Bagel,Bakery,1,2.5,In-store
+A587,2026-12-03 12:30:00,Espresso,Coffee,1,3.0,Online
+A588,2026-12-03 12:59:00,Bagel,Bakery,1,2.5,Online
+A588,2026-12-03 12:59:00,Orange juice,Drinks,2,4.0,In-store
+A588,2026-12-03 12:59:00,Espresso,Coffee,1,3.0,In-store
+A589,2026-12-03 13:26:00,Espresso,Coffee,2,3.0,In-store
+A590,2026-12-03 13:40:00,Espresso,Coffee,2,3.0,Online
+A590,2026-12-03 13:40:00,Orange juice,Drinks,1,4.0,In-store
+A590,2026-12-03 13:40:00,Bagel,Bakery,2,2.5,Online
+A591,2026-12-03 14:02:00,Bagel,Bakery,1,2.5,Online
+A591,2026-12-03 14:02:00,Salad bowl,Food,2,10.5,Online
+A592,2026-12-03 14:38:00,Espresso,Coffee,2,3.0,In-store
+A593,2026-12-03 14:51:00,Orange juice,Drinks,2,4.0,Online
+A594,2026-12-03 15:20:00,Bagel,Bakery,1,2.5,In-store
+A595,2026-12-03 15:35:00,Orange juice,Drinks,1,4.0,In-store
+A595,2026-12-03 15:35:00,Salad bowl,Food,1,10.5,Online
+A595,2026-12-03 15:35:00,Bagel,Bakery,1,2.5,In-store
+A596,2026-12-03 15:57:00,Espresso,Coffee,1,3.0,In-store
+A596,2026-12-03 15:57:00,Orange juice,Drinks,1,4.0,Online
+A597,2026-12-03 16:07:00,Bagel,Bakery,2,2.5,In-store
+A597,2026-12-03 16:07:00,Salad bowl,Food,1,10.5,Online
+A598,2026-12-03 16:42:00,Orange juice,Drinks,1,4.0,In-store
+A598,2026-12-03 16:42:00,Bagel,Bakery,1,2.5,In-store
+A598,2026-12-03 16:42:00,Salad bowl,Food,2,10.5,Online
+A599,2026-12-03 17:21:00,Bagel,Bakery,1,2.5,In-store
+A600,2026-12-03 17:55:00,Orange juice,Drinks,2,4.0,Online
+A600,2026-12-03 17:55:00,Espresso,Coffee,1,3.0,In-store
