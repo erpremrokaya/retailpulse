@@ -4,6 +4,7 @@ Timestamps are passed in from Python (store local time) instead of using
 SQLite's 'now', which is UTC.
 """
 from datetime import datetime, timedelta
+from functools import lru_cache
 
 import pandas as pd
 
@@ -85,7 +86,14 @@ def revenue_by_hour_today(store_id: int, now: datetime) -> pd.DataFrame:
 
 
 def avg_hourly_profile(store_id: int, now: datetime, days: int = 28) -> pd.DataFrame:
-    """Average revenue per hour over past days (excluding today) - the 'normal' day shape."""
+    """Average revenue per hour over past days (excluding today) - the 'normal' day shape.
+    Cached per store per day, because past days don't change."""
+    return _avg_hourly_profile(store_id, now.strftime("%Y-%m-%d"), days).copy()
+
+
+@lru_cache(maxsize=64)
+def _avg_hourly_profile(store_id: int, day: str, days: int) -> pd.DataFrame:
+    now = datetime.strptime(day, "%Y-%m-%d")
     start = (now - timedelta(days=days)).strftime("%Y-%m-%d 00:00:00")
     today = now.strftime("%Y-%m-%d 00:00:00")
     return query_df(
@@ -179,23 +187,29 @@ def product_performance(store_id: int, now: datetime) -> pd.DataFrame:
 
 
 def recent_orders(store_id: int, limit: int = 15) -> pd.DataFrame:
+    """Latest orders with their items. Picks the newest orders first, then joins only those."""
     return query_df(
         """
-        SELECT o.order_id,
-               substr(o.created_at, 12, 8) AS time,
+        WITH recent AS (
+            SELECT order_id, created_at, channel, total
+            FROM orders
+            WHERE store_id = ?
+            ORDER BY created_at DESC, order_id DESC
+            LIMIT ?
+        )
+        SELECT r.order_id,
+               substr(r.created_at, 12, 8) AS time,
                GROUP_CONCAT(
                    CASE WHEN oi.quantity > 1 THEN oi.quantity || '× ' ELSE '' END || p.name,
                    ', '
                )                           AS items,
-               o.channel,
-               o.total
-        FROM orders o
-        JOIN order_items oi ON oi.order_id   = o.order_id
-        JOIN products    p  ON p.product_id  = oi.product_id
-        WHERE o.store_id = ?
-        GROUP BY o.order_id
-        ORDER BY o.created_at DESC, o.order_id DESC
-        LIMIT ?
+               r.channel,
+               r.total
+        FROM recent r
+        JOIN order_items oi ON oi.order_id  = r.order_id
+        JOIN products    p  ON p.product_id = oi.product_id
+        GROUP BY r.order_id
+        ORDER BY r.created_at DESC, r.order_id DESC
         """,
         (store_id, limit),
     )

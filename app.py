@@ -68,7 +68,7 @@ app.layout = html.Div([
     html.Main([
         html.Div(id="kpis", className="kpis"),
         html.Div([
-            card("Live revenue", "Revenue per minute, last 60 minutes — refreshes every 3 seconds",
+            card("Live revenue", "Revenue per minute, last 60 minutes — refreshes automatically",
                  dcc.Graph(id="live-chart", config={"displayModeBar": False})),
             card("AI insights", "Generated from your sales data on every refresh",
                  html.Ul(id="insights", className="ins"),
@@ -111,7 +111,7 @@ app.layout = html.Div([
         html.P("Data sources: simulator.py (demo), square_sync.py (live Square sales) or import_csv.py (any CSV export).",
                className="note"),
     ]),
-    dcc.Interval(id="tick", interval=3000),
+    dcc.Interval(id="tick", interval=int(os.environ.get("RETAILPULSE_REFRESH_MS", 5000))),
 ])
 
 
